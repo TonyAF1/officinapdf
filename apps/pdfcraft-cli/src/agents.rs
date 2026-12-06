@@ -128,7 +128,9 @@ impl Window {
             Ok(answer) => answer,
             Err(e) => {
                 self.conn = None;
-                Err(format!("lost the connection to the OfficinaPDF window ({e}); `{method}` may or may not have run: check the window before retrying"))
+                Err(format!(
+                    "lost the connection to the OfficinaPDF window ({e}); `{method}` may or may not have run: check the window before retrying"
+                ))
             }
         }
     }

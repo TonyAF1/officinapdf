@@ -224,7 +224,9 @@ fn start_check(from_start: bool) {
 /// The newest release this program doesn't have yet, with the checksum of its installer.
 fn check() -> Result<Option<Release>, String> {
     let http = http()?;
-    let Some(mut release) = craft::update::check_for_update(&app(), &http, env!("CARGO_PKG_VERSION")).map_err(|e| e.to_string())? else { return Ok(None) };
+    let Some(mut release) = craft::update::check_for_update(&app(), &http, env!("CARGO_PKG_VERSION")).map_err(|e| e.to_string())? else {
+        return Ok(None);
+    };
     // The checksum comes with the release; when GitHub didn't send one, SHA256SUMS.txt has it.
     if let Some(sums) = release.sums_asset().map(|a| a.url.clone())
         && let Some(text) = http.get_text(&sums)?

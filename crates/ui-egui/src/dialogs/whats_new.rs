@@ -26,6 +26,11 @@ pub struct Release {
 }
 
 pub const RELEASES: &[Release] = &[
+    Release {
+        version: "0.11.0",
+        date: "dicembre 2026",
+        notes: &["Aggiornamento a PdfCraft 0.23.1: 1700 modifiche tra correzioni e novità, con la nuova grafica di PdfCraft."],
+    },
     Release { version: "0.10.2", date: "novembre 2026", notes: &["Dopo un aggiornamento il file scaricato viene cancellato da solo."] },
     Release {
         version: "0.10.1",
@@ -135,12 +140,7 @@ pub(crate) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
         return;
     }
     let mut open = true;
-    egui::Window::new(tl!("What's new"))
-        .open(&mut open)
-        .collapsible(false)
-        .resizable(false)
-        .default_width(560.0)
-        .show(&ctx, content);
+    egui::Window::new(tl!("What's new")).open(&mut open).collapsible(false).resizable(false).default_width(560.0).show(&ctx, content);
     if !open {
         app.whats_new_open = false;
     }
