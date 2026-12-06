@@ -16,9 +16,9 @@
 use std::path::{Path, PathBuf};
 use std::sync::{Mutex, MutexGuard, PoisonError};
 
-use craft_update::http::Transfer;
-use craft_update::release::{Asset, Release};
-use craft_update::{Http, Stop};
+use craft::update::http::Transfer;
+use craft::update::release::{Asset, Release};
+use craft::update::{Http, Stop};
 
 /// The repository that publishes OfficinaPDF's releases.
 const REPO: &str = "TonyAF1/officinapdf";
@@ -185,8 +185,8 @@ fn remember_offer(settings: Option<&Path>, now: i64) {
 }
 
 /// OfficinaPDF's releases, as `craft_update` reads them.
-const fn app() -> craft_update::app::App {
-    craft_update::app::App { id: "officinapdf", repo: REPO, ..crate::UPDATE_APP }
+const fn app() -> craft::update::app::App {
+    craft::update::app::App { id: "officinapdf", repo: REPO, ..crate::UPDATE_APP }
 }
 
 fn http() -> Result<Http, String> {
@@ -224,12 +224,12 @@ fn start_check(from_start: bool) {
 /// The newest release this program doesn't have yet, with the checksum of its installer.
 fn check() -> Result<Option<Release>, String> {
     let http = http()?;
-    let Some(mut release) = craft_update::check_for_update(&app(), &http, env!("CARGO_PKG_VERSION"))? else { return Ok(None) };
+    let Some(mut release) = craft::update::check_for_update(&app(), &http, env!("CARGO_PKG_VERSION")).map_err(|e| e.to_string())? else { return Ok(None) };
     // The checksum comes with the release; when GitHub didn't send one, SHA256SUMS.txt has it.
     if let Some(sums) = release.sums_asset().map(|a| a.url.clone())
         && let Some(text) = http.get_text(&sums)?
     {
-        release.apply_sums(&craft_update::release::parse_sha256sums(&text));
+        release.apply_sums(&craft::update::release::parse_sha256sums(&text));
     }
     installer(&release)?;
     Ok(Some(release))

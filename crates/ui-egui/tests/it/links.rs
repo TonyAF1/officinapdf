@@ -1,21 +1,26 @@
-//! The About dialog. The community links upstream shows are removed in this private fork.
+//! The About dialog shows the credits. The community links upstream shows (and the home screen's
+//! community card) are removed in this private fork.
 
 use egui_kittest::Harness;
 use egui_kittest::kittest::Queryable;
-use pdfcraft_ui_egui::{Dialog, PdfCraftApp};
+use pdfcraft_ui_egui::PdfCraftApp;
 
 fn harness(setup: impl FnOnce(&mut PdfCraftApp) + 'static) -> Harness<'static, PdfCraftApp> {
-    let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).build_eframe(move |_cc| {
-        let mut app = PdfCraftApp::new();
-        app.set_option("language", "en").unwrap();
-        setup(&mut app);
-        app
+    let mut h = Harness::builder().with_size(egui::vec2(1400.0, 900.0)).build_eframe(move |cc| {
+        crate::support::install_runtime(&cc.egui_ctx);
+        {
+            let mut app = crate::control::new_app();
+            app.set_option(&egui::Context::default(), "language", "en").unwrap();
+            setup(&mut app);
+            app
+        }
     });
     h.run_steps(4);
     h
 }
 
-/// Runs frames until the node labelled `label` exists and has stopped moving, then returns it.
+/// Runs frames until the node labelled `label` exists and has stopped moving, then returns it. A table row is named by
+/// its first cell, so a name may be the row's and its cell's: the first (outer) node is the one returned.
 ///
 /// The About dialog is a modal centred on its own size, and switching tabs changes that size, so
 /// for a few frames afterwards the modal grows and recentres and every control in it moves. A
@@ -26,9 +31,9 @@ fn settled<'a>(h: &'a mut Harness<'static, PdfCraftApp>, label: &'a str) -> egui
     let mut last = None;
     for _ in 0..60 {
         h.run_steps(1);
-        let now = h.query_by_label(label).map(|n| n.rect());
+        let now = h.query_all_by_label(label).next().map(|n| n.rect());
         if now.is_some() && now == last {
-            return h.get_by_label(label);
+            return h.query_all_by_label(label).next().expect("the node was just found");
         }
         last = now;
     }
@@ -37,7 +42,7 @@ fn settled<'a>(h: &'a mut Harness<'static, PdfCraftApp>, label: &'a str) -> egui
 
 #[test]
 fn about_dialog_has_contributors_and_models_tabs() {
-    let mut h = harness(|app| app.dialog = Some(Dialog::About));
+    let mut h = harness(|app| app.set_option(&egui::Context::default(), "dialog", "about").unwrap());
     settled(&mut h, "Contributors").click();
     // The owner is always in the compiled-in credits (contributors/contributors.json), shown by username.
     settled(&mut h, "@echelon");
@@ -48,4 +53,40 @@ fn about_dialog_has_contributors_and_models_tabs() {
     settled(&mut h, "Models").click();
     h.run_steps(4);
     assert!(h.query_all_by_label("Anthropic").count() >= 1);
+}
+
+#[test]
+fn embedded_mode_hides_community_links_and_discord_button() {
+    let h = harness(|app| {
+        app.embedded = true;
+    });
+    assert!(h.query_by_label("Join the ArtCraft community").is_none());
+    assert!(h.query_by_label("Join our Discord").is_none());
+    assert!(h.query_by_label("OfficinaPDF web page").is_none());
+    assert!(h.query_by_label("OfficinaPDF on GitHub").is_none());
+    assert!(h.query_by_label("ArtCraft website").is_none());
+    assert!(h.query_by_label("Discord").is_none());
+}
+
+#[test]
+fn set_option_embedded_configures_flag() {
+    let mut app = crate::control::new_app();
+    let ctx = egui::Context::default();
+    assert!(!app.embedded);
+    app.set_option(&ctx, "embedded", "true").unwrap();
+    assert!(app.embedded);
+    app.set_option(&ctx, "embedded", "off").unwrap();
+    assert!(!app.embedded);
+    app.set_option(&ctx, "embedded", "1").unwrap();
+    assert!(app.embedded);
+    app.set_option(&ctx, "embedded", "0").unwrap();
+    assert!(!app.embedded);
+    app.set_option(&ctx, "embedded", "on").unwrap();
+    assert!(app.embedded);
+    app.set_option(&ctx, "embedded", "false").unwrap();
+    assert!(!app.embedded);
+    for value in ["yes", ""] {
+        assert!(app.set_option(&ctx, "embedded", value).is_err());
+        assert!(!app.embedded, "a refused value leaves the flag unchanged");
+    }
 }

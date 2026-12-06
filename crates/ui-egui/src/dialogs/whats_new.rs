@@ -4,11 +4,13 @@
 //!
 //! Above the notes, Help ▸ Check for updates: whether GitHub has a newer OfficinaPDF, and the
 //! button that downloads it, with a progress bar, and installs it (`update`).
+//!
+//! A movable window beside the dialog host (`dialogs::host::windows`), open while
+//! `PdfCraftApp::whats_new_open` is set.
 
 use egui::RichText;
 
-use crate::theme::{self, Tokens};
-use crate::{Dialog, PdfCraftApp, widgets};
+use crate::PdfCraftApp;
 
 #[cfg(not(target_arch = "wasm32"))]
 mod update;
@@ -98,6 +100,11 @@ impl PdfCraftApp {
     pub fn set_source_update_check(&mut self) {
         update::enable();
     }
+
+    /// Help ▸ What's new (`help.whats_new`).
+    pub(crate) fn open_whats_new(&mut self) {
+        self.whats_new_open = true;
+    }
 }
 
 /// Help ▸ Check for updates: ask whether there is a newer OfficinaPDF and show the answer.
@@ -105,10 +112,10 @@ pub(crate) fn check_for_updates(app: &mut PdfCraftApp) {
     #[cfg(not(target_arch = "wasm32"))]
     if update::enabled() {
         update::check_now();
-        app.dialog = Some(Dialog::WhatsNew);
+        app.open_whats_new();
         return;
     }
-    // Not the desktop app (a test, the web build): PdfCraft's own check, which asks only the
+    // Not the desktop app (a test, the web build): the framework's own check, which asks only the
     // source it was given.
     app.check_for_updates();
 }
@@ -119,99 +126,110 @@ pub(crate) fn finish_on_exit() {
     update::on_exit();
 }
 
-/// Each frame: the check at start, which opens this window when a newer version exists.
-pub(super) fn poll(app: &mut PdfCraftApp) {
+/// Each pass: the check at start, which opens the window when a newer version exists, then the
+/// window itself.
+pub(crate) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+    let ctx = ui.ctx().clone();
+    poll(app, &ctx);
+    if !app.whats_new_open {
+        return;
+    }
+    let mut open = true;
+    egui::Window::new(tl!("What's new"))
+        .open(&mut open)
+        .collapsible(false)
+        .resizable(false)
+        .default_width(560.0)
+        .show(&ctx, content);
+    if !open {
+        app.whats_new_open = false;
+    }
+}
+
+/// The check at start and what the update asks of the program.
+fn poll(app: &mut PdfCraftApp, ctx: &egui::Context) {
     #[cfg(not(target_arch = "wasm32"))]
     {
-        let settings = crate::portable::data_dir().map(std::path::Path::to_path_buf).or_else(|| eframe::storage_dir("OfficinaPDF"));
-        if update::poll(app.update_check_at_start, settings.as_deref()) && app.dialog.is_none() {
-            app.dialog = Some(Dialog::WhatsNew);
+        let settings = crate::settings::resolution().dir.clone();
+        if update::poll(app.update_check_at_start, settings.as_deref()) {
+            app.open_whats_new();
         }
         // "Riavvia e installa": the normal way of closing, which asks about unsaved documents.
-        if update::take_quit_request()
-            && let Some(ctx) = &app.ctx
-        {
-            ctx.send_viewport_cmd(egui::ViewportCommand::Close);
+        if update::take_quit_request() {
+            app.request_quit(ctx);
         }
         // The answers come from another thread: look again soon, even with no input.
-        if matches!(update::status(), update::Status::Checking | update::Status::Downloading { .. })
-            && let Some(ctx) = &app.ctx
-        {
+        if matches!(update::status(), update::Status::Checking | update::Status::Downloading { .. }) {
             ctx.request_repaint_after(std::time::Duration::from_millis(300));
         }
     }
     #[cfg(target_arch = "wasm32")]
-    let _ = app;
+    let _ = (app, ctx);
 }
 
 /// The update panel: what the check found, and the button for what can be done next.
 #[cfg(not(target_arch = "wasm32"))]
-fn update_ui(ui: &mut egui::Ui, t: &Tokens) {
+fn update_ui(ui: &mut egui::Ui) {
     use update::Status;
     let status = update::status();
-    egui::Frame::NONE
-        .fill(t.card)
-        .stroke(egui::Stroke::new(1.0, t.border))
-        .corner_radius(egui::CornerRadius::same(10))
-        .inner_margin(egui::Margin::same(12))
-        .show(ui, |ui| {
-            ui.set_width(ui.available_width());
-            ui.label(RichText::new("Aggiornamenti").font(theme::semibold(15.0)));
-            ui.add_space(4.0);
-            let (text, button) = match &status {
-                Status::Idle => ("OfficinaPDF controlla da solo se esiste una versione più nuova.".to_owned(), Some("Verifica aggiornamenti")),
-                Status::Checking => ("Cerco una versione più nuova…".to_owned(), None),
-                Status::UpToDate => (format!("OfficinaPDF {} è la versione più recente.", env!("CARGO_PKG_VERSION")), Some("Verifica di nuovo")),
-                Status::Available(version) => (
-                    format!("È disponibile OfficinaPDF {version}. \"Aggiorna ora\" la scarica: poi OfficinaPDF si chiude e si riapre aggiornato."),
-                    Some("Aggiorna ora"),
-                ),
-                Status::Downloading { done, total } => {
-                    let fraction = if *total > 0 { (*done as f32 / *total as f32).clamp(0.0, 1.0) } else { 0.0 };
-                    ui.add(egui::ProgressBar::new(fraction).text("OfficinaPDF in aggiornamento…").animate(true));
-                    ("Scarico la nuova versione: puoi continuare a lavorare.".to_owned(), None)
-                }
-                Status::Ready(version) => (
-                    format!("OfficinaPDF {version} è pronta. Per finire OfficinaPDF si chiude e si riapre aggiornato (ti chiede prima di salvare i documenti aperti)."),
-                    Some("Riavvia e installa"),
-                ),
-                Status::Installing => ("OfficinaPDF si sta chiudendo per installare l'aggiornamento…".to_owned(), None),
-                Status::Failed(why) => (format!("Non riesco ad aggiornare: {why}."), Some("Riprova")),
-            };
-            ui.horizontal_wrapped(|ui| {
-                if status == Status::Checking {
-                    ui.spinner();
-                    ui.ctx().request_repaint_after(std::time::Duration::from_millis(200));
-                }
-                ui.label(RichText::new(text).color(t.text_muted));
-            });
-            if let Some(label) = button {
-                ui.add_space(8.0);
-                let primary = matches!(status, Status::Available(_) | Status::Ready(_));
-                if widgets::pill_button(ui, label, primary).clicked() {
-                    match status {
-                        Status::Available(_) => update::start(),
-                        Status::Ready(_) => update::install_now(),
-                        _ => update::check_now(),
-                    }
+    let muted = ui.visuals().weak_text_color();
+    egui::Frame::group(ui.style()).inner_margin(egui::Margin::same(12)).show(ui, |ui| {
+        ui.set_width(ui.available_width());
+        ui.label(RichText::new("Aggiornamenti").strong().size(15.0));
+        ui.add_space(4.0);
+        let (text, button) = match &status {
+            Status::Idle => ("OfficinaPDF controlla da solo se esiste una versione più nuova.".to_owned(), Some("Verifica aggiornamenti")),
+            Status::Checking => ("Cerco una versione più nuova…".to_owned(), None),
+            Status::UpToDate => (format!("OfficinaPDF {} è la versione più recente.", env!("CARGO_PKG_VERSION")), Some("Verifica di nuovo")),
+            Status::Available(version) => (
+                format!("È disponibile OfficinaPDF {version}. \"Aggiorna ora\" la scarica: poi OfficinaPDF si chiude e si riapre aggiornato."),
+                Some("Aggiorna ora"),
+            ),
+            Status::Downloading { done, total } => {
+                let fraction = if *total > 0 { (*done as f32 / *total as f32).clamp(0.0, 1.0) } else { 0.0 };
+                ui.add(egui::ProgressBar::new(fraction).text("OfficinaPDF in aggiornamento…").animate(true));
+                ("Scarico la nuova versione: puoi continuare a lavorare.".to_owned(), None)
+            }
+            Status::Ready(version) => (
+                format!("OfficinaPDF {version} è pronta. Per finire OfficinaPDF si chiude e si riapre aggiornato (ti chiede prima di salvare i documenti aperti)."),
+                Some("Riavvia e installa"),
+            ),
+            Status::Installing => ("OfficinaPDF si sta chiudendo per installare l'aggiornamento…".to_owned(), None),
+            Status::Failed(why) => (format!("Non riesco ad aggiornare: {why}."), Some("Riprova")),
+        };
+        ui.horizontal_wrapped(|ui| {
+            if status == Status::Checking {
+                ui.spinner();
+                ui.ctx().request_repaint_after(std::time::Duration::from_millis(200));
+            }
+            ui.label(RichText::new(text).color(muted));
+        });
+        if let Some(label) = button {
+            ui.add_space(8.0);
+            let primary = matches!(status, Status::Available(_) | Status::Ready(_));
+            let button = if primary { egui::Button::new(RichText::new(label).strong()).fill(ui.visuals().selection.bg_fill) } else { egui::Button::new(label) };
+            if ui.add(button).clicked() {
+                match status {
+                    Status::Available(_) => update::start(),
+                    Status::Ready(_) => update::install_now(),
+                    _ => update::check_now(),
                 }
             }
-        });
+        }
+    });
     ui.add_space(12.0);
 }
 
-/// The dialog's content.
-pub fn ui(ui: &mut egui::Ui) {
-    let t = Tokens::get(ui.ctx());
-    ui.label(RichText::new(tl!("What's new")).font(theme::semibold(18.0)));
-    ui.add_space(8.0);
+/// The window's content.
+fn content(ui: &mut egui::Ui) {
+    let muted = ui.visuals().weak_text_color();
     #[cfg(not(target_arch = "wasm32"))]
-    update_ui(ui, &t);
+    update_ui(ui);
     egui::ScrollArea::vertical().max_height(LIST_HEIGHT).auto_shrink([false, true]).show(ui, |ui| {
         for release in RELEASES {
             ui.horizontal(|ui| {
-                ui.label(RichText::new(format!("OfficinaPDF {}", release.version)).font(theme::semibold(15.0)));
-                ui.label(RichText::new(release.date).color(t.text_muted));
+                ui.label(RichText::new(format!("OfficinaPDF {}", release.version)).strong().size(15.0));
+                ui.label(RichText::new(release.date).color(muted));
             });
             for note in release.notes {
                 ui.horizontal_wrapped(|ui| {

@@ -18,6 +18,8 @@
 #![deny(clippy::unwrap_used, clippy::expect_used, clippy::panic, clippy::unimplemented, clippy::todo, clippy::unreachable)]
 
 #[cfg(feature = "mcp")]
+mod agents;
+#[cfg(feature = "mcp")]
 mod automation_args;
 mod batch;
 
@@ -36,7 +38,12 @@ macro_rules! mcp_usage {
     () => {
         "\
 officinapdf-cli mcp    [--root DIR] [--compact] [--automation-read-root DIR] [--automation-write-root DIR]
+                    [--headless] [--when-closed launch|headless|error]
                                                            MCP server on stdin/stdout (opt-in)
+                                                           while AI agents may use OfficinaPDF (ArtCraft Launcher › Settings ›
+                                                           AI agents), the ui_* tools drive the open window, found without a
+                                                           port or token; --headless never looks for it; --when-closed
+                                                           overrides what a closed app does (Preferences › AI Integrations)
                                                            --compact lists a core set of tools plus tool_search and tool_call
                                                            --automation-read-root / --automation-write-root confine the files the
                                                            agent's tools read (open, combine, import, fonts, certificates…) and
@@ -84,7 +91,7 @@ officinapdf-cli check  <files or dirs…> [--timeout 20] [--dpi 36] [--json out.
 officinapdf-cli audit  <file.pdf> [--password PW]            find faux redactions (fails when found)
 officinapdf-cli batch <files or dirs...> --steps convert,ocr,optimize --out-dir DIR
                       [--recursive] [--root DIR] [--stop-on-error]
-                      [--ppi 150] [--quality 60] [--dpi 300] [--language en] [--ocr-all-pages]
+                      [--ppi 150] [--quality 60] [--dpi 300] [--language en] [--ocr-all-pages] [--log FILE] [--dry-run]
 officinapdf-cli tools                                       automation tools and their JSON Schemas
 officinapdf-cli run    <tool> [key=value …] [--root DIR] [--out image.png]
 officinapdf-cli run    --script steps.json [--root DIR] [--report]
@@ -92,8 +99,8 @@ officinapdf-cli run    --script steps.json [--root DIR] [--report]
 ",
     mcp_usage!(),
     "\
-officinapdf-cli ui     --control FILE <method> [key=value …] [--out shot.png]
-                                                           drive a running app started with --control FILE"
+officinapdf-cli ui     --control PORT (--control-token-file FILE | --control-token TOKEN) <method> [key=value …] [--out shot.png]
+                                                           drive a running app started with --control PORT"
 );
 
 fn main() -> ExitCode {
