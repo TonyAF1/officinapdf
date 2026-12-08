@@ -27,6 +27,11 @@ pub struct Release {
 
 pub const RELEASES: &[Release] = &[
     Release {
+        version: "0.11.1",
+        date: "dicembre 2026",
+        notes: &["Tradotte in italiano circa 2450 scritte arrivate con la nuova grafica (schermata iniziale, menu, finestre e controlli)."],
+    },
+    Release {
         version: "0.11.0",
         date: "dicembre 2026",
         notes: &["Aggiornamento a PdfCraft 0.23.1: 1700 modifiche tra correzioni e novità, con la nuova grafica di PdfCraft."],

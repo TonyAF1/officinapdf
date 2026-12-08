@@ -71,3 +71,2457 @@
 	Mouse wheel scroll speed	Velocità di scorrimento della rotellina
 	Only the document's owner can change its security (open it with the permissions password)	Solo il proprietario del documento può modificarne la sicurezza (aprilo con la password delle autorizzazioni)
 	Warning	Avviso
+
+# OfficinaPDF 0.11.1: strings new in PdfCraft 0.23.1 and in the craft libraries it uses, translated
+# from the plain meaning of the English text.
+	 ({n} left as they are)	 ({n} lasciate come sono)
+	(page {p})	(pagina {p})
+	(searching… {s} of {p} pages)	(ricerca… {s} di {p} pagine)
+	({n} at {dpi} dpi, the largest size they can be drawn at)	({n} a {dpi} dpi, la dimensione massima a cui si possono disegnare)
+	({s} not exported: {first})	({s} non esportati: {first})
+	, Expires:	, Scade:
+	1 page scanned	1 pagina acquisita
+	3D model	Modello 3D
+	3D model canvas	Area del modello 3D
+	3D models on this page	Modelli 3D in questa pagina
+	; 1 image downsampled	; 1 immagine ricampionata
+	; 1 signed file kept its images	; 1 file firmato ha mantenuto le sue immagini
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; convertito in {level}, ma non è ancora tutto conforme ({first}); vedi Applica standard PDF ▸ Salva come PDF/A
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; non ancora PDF/A: {list} (aprili in Applica standard PDF ▸ Salva come PDF/A)
+	; not saved as {level}: {why}	; non salvato come {level}: {why}
+	; saved as {level}	; salvato come {level}
+	; the document is signed, so its images were left as they are	; il documento è firmato, quindi le sue immagini sono state lasciate come sono
+	; {n} images downsampled	; {n} immagini ricampionate
+	; {n} saved as PDF/A	; {n} salvati come PDF/A
+	; {n} signed files kept their images	; {n} file firmati hanno mantenuto le loro immagini
+	A CMap maps a character code to a CID above 65535	Una CMap associa un codice carattere a un CID superiore a 65535
+	A JPEG picture in CMYK can't be converted yet	Un'immagine JPEG in CMYK non si può ancora convertire
+	A PrinterMark annotation overlaps the TrimBox or ArtBox	Un'annotazione PrinterMark si sovrappone al TrimBox o all'ArtBox
+	A bitmap image is drawn at {} ppi	Un'immagine bitmap è disegnata a {} ppi
+	A colour image is drawn at {} ppi	Un'immagine a colori è disegnata a {} ppi
+	A colour operator's operands don't match its colour space	Gli operandi di un operatore di colore non corrispondono al suo spazio colore
+	A colour space is nested too deeply for the spaces under it to be checked	Uno spazio colore è annidato troppo in profondità per controllare gli spazi sottostanti
+	A colour space is nested too deeply to convert	Uno spazio colore è annidato troppo in profondità per essere convertito
+	A colour space's ICC profile can't be used to convert its colour	Il profilo ICC di uno spazio colore non si può usare per convertirne il colore
+	A content stream can't be read, so its colour can't be converted	Un flusso di contenuto non si può leggere, quindi il suo colore non si può convertire
+	A content stream is drawn with different resources in different places, so its colour can't be converted	Un flusso di contenuto è disegnato con risorse diverse in punti diversi, quindi il suo colore non si può convertire
+	A document script couldn't run: {detail}	Uno script del documento non è stato eseguito: {detail}
+	A form XObject is a transparency group	Un XObject modulo è un gruppo di trasparenza
+	A form XObject refers to a page of another file (reference XObject)	Un XObject modulo fa riferimento a una pagina di un altro file (XObject di riferimento)
+	A form XObject with marked content (MCIDs) is drawn {n} times	Un XObject modulo con contenuto marcato (MCID) è disegnato {n} volte
+	A form field has text that can't be kept yet.	Un campo modulo contiene testo che non si può ancora mantenere.
+	A graphics state has a halftone phase (HTP)	Uno stato grafico ha una fase di retino (HTP)
+	A graphics state has a rendering intent that isn't a name	Uno stato grafico ha un intento di rendering che non è un nome
+	A graphics state has a transfer function (TR)	Uno stato grafico ha una funzione di trasferimento (TR)
+	A graphics state has a transfer function (TR2) other than Default	Uno stato grafico ha una funzione di trasferimento (TR2) diversa da Default
+	A graphics state has the rendering intent {}, which isn't a standard one	Uno stato grafico ha l'intento di rendering {}, che non è standard
+	A graphics state sets an opacity below 1	Uno stato grafico imposta un'opacità inferiore a 1
+	A graphics state uses a soft mask	Uno stato grafico usa una maschera morbida
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	Uno stato grafico usa il metodo di fusione {}, che ISO 32000-1 non definisce
+	A graphics state uses the {} blend mode	Uno stato grafico usa il metodo di fusione {}
+	A gray image is drawn at {} ppi	Un'immagine in scala di grigi è disegnata a {} ppi
+	A halftone has a HalftoneName	Un retino ha un HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Un retino ha una funzione di trasferimento, ammessa solo nel retino di un colorante non primario
+	A halftone has type {}: only types 1 and 5 are allowed	Un retino è di tipo {}: sono ammessi solo i tipi 1 e 5
+	A halftone's HalftoneType is missing or isn't an integer	Il HalftoneType di un retino manca o non è un numero intero
+	A line has width 0, the thinnest the printer can draw	Una linea ha spessore 0, il più sottile che la stampante possa disegnare
+	A line is {} pt wide	Una linea è spessa {} pt
+	A mesh shading's colours change too sharply between its corners to convert to CMYK exactly	I colori di un'ombreggiatura a maglia cambiano troppo bruscamente tra gli angoli per convertirli esattamente in CMYK
+	A name is longer than 127 bytes	Un nome è più lungo di 127 byte
+	A pattern over RGB or device-independent colour can't be converted to CMYK yet	Un motivo su colore RGB o indipendente dal dispositivo non si può ancora convertire in CMYK
+	A picture with a colour-key mask can't be converted to CMYK yet	Un'immagine con maschera a chiave di colore non si può ancora convertire in CMYK
+	A picture with a decode array or a colour-key mask can't be converted to CMYK yet	Un'immagine con array di decodifica o maschera a chiave di colore non si può ancora convertire in CMYK
+	A picture with other than 8 bits per component can't be converted to CMYK yet	Un'immagine con più o meno di 8 bit per componente non si può ancora convertire in CMYK
+	A picture's data can't be read, so it can't be converted to CMYK	I dati di un'immagine non si possono leggere, quindi non si può convertire in CMYK
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Un numero reale è fuori da ±3,403 × 10³⁸, oppure non è zero ma sta entro ±1,175 × 10⁻³⁸
+	A run numbers at most {n} files.	Un'esecuzione numera al massimo {n} file.
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Uno script modificato qui può essere lungo al massimo 256 KiB; la modifica non è stata fatta.
+	A shading in RGB or device-independent colour can't be converted to CMYK yet	Un'ombreggiatura in colore RGB o indipendente dal dispositivo non si può ancora convertire in CMYK
+	A shading uses {} colour	Un'ombreggiatura usa il colore {}
+	A shading's colour function can't be read or evaluated	La funzione di colore di un'ombreggiatura non si può leggere o calcolare
+	A shading's colour function can't be resampled into CMYK exactly	La funzione di colore di un'ombreggiatura non si può ricampionare esattamente in CMYK
+	A shading's data can't be read, so it can't be converted to CMYK	I dati di un'ombreggiatura non si possono leggere, quindi non si può convertire in CMYK
+	A signature is still waiting for its approval.	Una firma è ancora in attesa di approvazione.
+	A stream uses JBIG2 compression	Un flusso usa la compressione JBIG2
+	A string is longer than 32767 bytes	Una stringa è più lunga di 32767 byte
+	A {} annotation lies inside the trim	Un'annotazione {} si trova dentro il formato rifilato
+	A {} annotation lies within the BleedBox	Un'annotazione {} si trova dentro il BleedBox
+	A {} colour space's parameters can't be read	I parametri di uno spazio colore {} non si possono leggere
+	Accept or reject the OCR review of the other document before running OCR here	Accetta o rifiuta la revisione OCR dell'altro documento prima di eseguire l'OCR qui
+	Accessibility Checker rules	Regole del controllo di accessibilità
+	Accessibility results	Risultati di accessibilità
+	Acres	Acri
+	Action	Azione
+	Action name	Nome dell'azione
+	Add 3D model	Aggiungi modello 3D
+	Add Bates Numbering to Files	Aggiungi numerazione Bates ai file
+	Add Bates numbering to files…	Aggiungi numerazione Bates ai file…
+	Add Tools to Hotbar	Aggiungi strumenti alla barra rapida
+	Add boundary point	Aggiungi punto di contorno
+	Add control point	Aggiungi punto di controllo
+	Add smaller unit	Aggiungi unità più piccola
+	Add tab to group	Aggiungi scheda al gruppo
+	Add tab to new group	Aggiungi scheda a un nuovo gruppo
+	Add the files to number.	Aggiungi i file da numerare.
+	Add tools to hotbar	Aggiungi strumenti alla barra rapida
+	Added text frame	Riquadro di testo aggiunto
+	Added {n} to your trusted certificates.	{n} aggiunto ai tuoi certificati attendibili.
+	Adds invisible text over each word and reduces scan images above the Downsample to resolution to it, for a smaller file	Aggiunge testo invisibile sopra ogni parola e riduce le immagini acquisite oltre la risoluzione di ricampionamento, per un file più piccolo
+	Advanced unit formats	Formati di unità avanzati
+	Agents use OfficinaPDF without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on.	Gli agenti usano OfficinaPDF senza finestra. L'interruttore Impostazioni › Agenti IA di ArtCraft Launcher li fa entrare nella finestra aperta quando l'opzione AI-MCP della suite è attiva.
+	Already trusted	Già attendibile
+	An image has a soft mask	Un'immagine ha una maschera morbida
+	An image or form has OPI information	Un'immagine o un modulo ha informazioni OPI
+	An image uses {} colour	Un'immagine usa il colore {}
+	An indexed colour space's table is too short to convert	La tabella di uno spazio colore indicizzato è troppo corta per la conversione
+	An inline image uses {} colour	Un'immagine incorporata usa il colore {}
+	An integer is outside the 32-bit range	Un numero intero è fuori dall'intervallo a 32 bit
+	An object has additional actions (/AA)	Un oggetto ha azioni aggiuntive (/AA)
+	An optional content configuration has an AS entry	Una configurazione di contenuto opzionale ha una voce AS
+	Angular unit	Unità angolare
+	Annotations inside the trim	Annotazioni dentro il formato rifilato
+	Another link request is awaiting your permission. Respond to it, then try opening the document again.	Un'altra richiesta di collegamento attende il tuo permesso. Rispondi, poi prova di nuovo ad aprire il documento.
+	Answer	Risposta
+	Apply preflight fixups	Applica correzioni di verifica preliminare
+	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…	Approva la firma sul dispositivo (per mSzafir: nella finestra di CloudSigner e nell'app mSzafir)…
+	Are you Sure you want to delete these {n} pages?	Vuoi davvero eliminare queste {n} pagine?
+	Are you Sure you want to delete this page?	Vuoi davvero eliminare questa pagina?
+	Area unit	Unità di area
+	Area units	Unità di area
+	Ask to scan more pages	Chiedi di acquisire altre pagine
+	At most (MB)	Al massimo (MB)
+	Auto Detect	Rilevamento automatico
+	Automatic text direction	Direzione del testo automatica
+	Azimuth	Azimut
+	Back to measurement	Torna alla misurazione
+	Background color & tint settings	Impostazioni di colore e tinta dello sfondo
+	Background image	Immagine di sfondo
+	Background opacity:	Opacità dello sfondo:
+	Background removal	Rimozione dello sfondo
+	Beside each original	Accanto a ogni originale
+	Bitmap images	Immagini bitmap
+	Black & White Document	Documento in bianco e nero
+	Black and white (binarize)	Bianco e nero (binarizza)
+	Bleed	Abbondanza
+	Bold is determined by the selected document font	Il grassetto dipende dal carattere del documento scelto
+	Bookmark	Segnalibro
+	Bottom margin	Margine inferiore
+	Bottom-left	In basso a sinistra
+	Boundary coordinates run from 0 to 1 across the viewport.	Le coordinate del contorno vanno da 0 a 1 attraverso la vista.
+	Boundary point	Punto di contorno
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Segni sui bordi dei riquadri: l'abbondanza ha una tacca, il rifilo due e l'area grafica tre.
+	Built-in	Predefinito
+	By name at time, date	Per nome, ora, data
+	CMYK colour needs a CMYK printing condition	Il colore CMYK richiede una condizione di stampa CMYK
+	Calculation	Calcolo
+	Calculation order links	Collegamenti dell'ordine di calcolo
+	Camera image	Immagine della fotocamera
+	Cancel caption placement	Annulla il posizionamento della didascalia
+	Cancel re-read	Annulla rilettura
+	Card size	Dimensione della scheda
+	Centimetres	Centimetri
+	Certificate chain	Catena di certificati
+	Certificate details	Dettagli del certificato
+	Certificates in {file}	Certificati in {file}
+	Change drawing scale	Cambia scala del disegno
+	Change marked text	Cambia testo marcato
+	Check for updates when OfficinaPDF starts	Cerca aggiornamenti all'avvio di OfficinaPDF
+	Checking Options ({on} of {all} in all categories)	Opzioni di controllo ({on} di {all} in tutte le categorie)
+	Checking for a newer version…	Ricerca di una versione più recente…
+	Checks a file for CMYK printing: fonts, colour, image resolution, hairlines, transparency, page boxes, encryption, JavaScript, annotations, Trapped and the PDF version	Controlla un file per la stampa CMYK: caratteri, colore, risoluzione delle immagini, linee sottili, trasparenza, riquadri di pagina, cifratura, JavaScript, annotazioni, Trapped e versione PDF
+	Checks not run	Controlli non eseguiti
+	Checks passed	Controlli superati
+	Chinese (Simplified) and English	Cinese (semplificato) e inglese
+	Choices	Scelte
+	Choose a control point inside the viewport.	Scegli un punto di controllo dentro la vista.
+	Choose a folder for the numbered copies	Scegli una cartella per le copie numerate
+	Choose a photo	Scegli una foto
+	Choose a point, then the two endpoints of a reference line.	Scegli un punto, poi i due estremi di una linea di riferimento.
+	Choose a tool to start measuring.	Scegli uno strumento per iniziare a misurare.
+	Choose a visible point on the model.	Scegli un punto visibile sul modello.
+	Choose advanced unit formats first.	Scegli prima i formati di unità avanzati.
+	Choose an endpoint, the angle vertex, then the other endpoint.	Scegli un estremo, il vertice dell'angolo, poi l'altro estremo.
+	Choose background image…	Scegli immagine di sfondo…
+	Choose the two endpoints.	Scegli i due estremi.
+	Choose three points on the circle.	Scegli tre punti sulla circonferenza.
+	Choose where the number goes.	Scegli dove va il numero.
+	Clause	Clausola
+	Cleaning up scans	Pulizia delle scansioni
+	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	Pulisce le immagini acquisite sul posto: testo riconosciuto, commenti e collegamenti delle pagine restano come sono.
+	Clear guides	Cancella guide
+	Clear points	Cancella punti
+	Click Continue to enter token PIN and sign.	Fai clic su Continua per inserire il PIN del token e firmare.
+	Click each vertex. Enter finishes the perimeter.	Fai clic su ogni vertice. Invio conclude il perimetro.
+	Click the boundary. Enter or the first point closes the area.	Fai clic sul contorno. Invio o il primo punto chiude l'area.
+	Click the control point on the map.	Fai clic sul punto di controllo sulla mappa.
+	Click the ends of a known reference length.	Fai clic sugli estremi di una lunghezza di riferimento nota.
+	Click the preview to place the caption on its measurement plane.	Fai clic sull'anteprima per posizionare la didascalia sul suo piano di misura.
+	Click two points to measure a distance.	Fai clic su due punti per misurare una distanza.
+	Close group	Chiudi gruppo
+	Close menu	Chiudi menu
+	Code set	Set di codici
+	Color Document	Documento a colori
+	Color Photo	Foto a colori
+	Colour images	Immagini a colori
+	Colour the profile doesn't allow	Colore non ammesso dal profilo
+	Columns and rows must each be 1 to 99.	Colonne e righe devono essere ciascuna da 1 a 99.
+	Comb characters:	Caratteri a pettine:
+	Combine engines	Combina motori
+	Comment under the pointer	Commento sotto il puntatore
+	Comments of this kind have no tool to set defaults for	Per i commenti di questo tipo non c'è uno strumento di cui impostare i valori predefiniti
+	Comments to send	Commenti da inviare
+	Commercial print (CMYK)	Stampa commerciale (CMYK)
+	Content not read to the end on pages: {pages}	Contenuto non letto fino in fondo nelle pagine: {pages}
+	Content uses DeviceRGB colour: PDF/X-1a allows only CMYK, gray and spot colour	Il contenuto usa colore DeviceRGB: PDF/X-1a ammette solo CMYK, grigio e colori spot
+	Content uses {} colour	Il contenuto usa il colore {}
+	Content uses {} colour, which doesn't match the output intent's colour space	Il contenuto usa il colore {}, che non corrisponde allo spazio colore dell'intento di output
+	Control point	Punto di controllo
+	Control points	Punti di controllo
+	Conversion factor	Fattore di conversione
+	Converted from an EPUB book.	Convertito da un libro EPUB.
+	Converting colour to CMYK needs the printing condition's ICC profile: choose a profile file	Per convertire il colore in CMYK serve il profilo ICC della condizione di stampa: scegli un file di profilo
+	Converts PDF user coordinates to easting, northing and elevation.	Converte le coordinate utente PDF in est, nord e quota.
+	Converts the result to PDF/A-2b for archiving and says what still keeps it from complying	Converte il risultato in PDF/A-2b per l'archiviazione e indica cosa impedisce ancora la conformità
+	Copied!	Copiato!
+	Copies beside the originals need a name ending, so they don't replace them.	Le copie accanto agli originali hanno bisogno di una desinenza nel nome, per non sostituirli.
+	Copy example	Copia esempio
+	Copy field into grid	Copia campo nella griglia
+	Copy into Grid	Copia nella griglia
+	Copy into Grid…	Copia nella griglia…
+	Copy name ending	Desinenza del nome della copia
+	Corrected text	Testo corretto
+	Couldn't check for updates: {e}	Impossibile cercare aggiornamenti: {e}
+	Couldn't enhance the scanned pages	Impossibile migliorare le pagine acquisite
+	Couldn't import the certificates: {e}	Impossibile importare i certificati: {e}
+	Couldn't insert from clipboard: {e}	Impossibile inserire dagli appunti: {e}
+	Couldn't start scanning	Impossibile avviare l'acquisizione
+	Create PDF from Images	Crea PDF da immagini
+	Create PDF from Scanner	Crea PDF da scanner
+	Create PDF from scanner…	Crea PDF da scanner…
+	Creep:	Scorrimento:
+	Crop image	Ritaglia immagine
+	Cursor Coordinates	Coordinate del cursore
+	Custom Color	Colore personalizzato
+	Custom calculation script:	Script di calcolo personalizzato:
+	Custom properties	Proprietà personalizzate
+	Custom stamp	Timbro personalizzato
+	Custom stamps	Timbri personalizzati
+	Custom text	Testo personalizzato
+	Custom zoom (%)	Zoom personalizzato (%)
+	Dark Grey	Grigio scuro
+	Date: {date}	Data: {date}
+	Datum accuracy	Precisione del datum
+	Decimal	Decimale
+	Decimal separator	Separatore decimale
+	Decorative border	Bordo decorativo
+	Default view	Vista predefinita
+	Degrees	Gradi
+	Delete graphic	Elimina grafica
+	Delete guide	Elimina guida
+	Delete line	Elimina linea
+	Delete lines	Elimina linee
+	Delete measurement	Elimina misura
+	Delete page?	Eliminare la pagina?
+	Denominator	Denominatore
+	Despeckle	Rimuovi puntini
+	Details:	Dettagli:
+	Detecting paper…	Rilevamento della carta…
+	Device-independent colour is used, so the output intent needs an embedded profile	Si usa colore indipendente dal dispositivo, quindi l'intento di output ha bisogno di un profilo incorporato
+	Differences	Differenze
+	Digital IDs	ID digitali
+	DisplayDocTitle isn't true: the window shows the file name	DisplayDocTitle non è true: la finestra mostra il nome del file
+	Distance unit	Unità di distanza
+	Distance units	Unità di distanza
+	Dock navigation rail on Left	Aggancia la barra di navigazione a sinistra
+	Dock navigation rail on Right	Aggancia la barra di navigazione a destra
+	Document feeder	Alimentatore di documenti
+	Document feeder (both sides)	Alimentatore di documenti (fronte e retro)
+	Document view	Vista documento
+	Double-click also finishes a perimeter or area.	Anche il doppio clic conclude un perimetro o un'area.
+	Downloaded measurements.	Misure scaricate.
+	Downsample images	Ricampiona immagini
+	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	Trascina una guida da un righello su una pagina; tieni premuto Maiusc mentre la rilasci per metterla su ogni pagina. Riportala su un righello per toglierla, oppure fai clic destro per colore, spessore ed etichetta. Guide e griglia non vengono mai salvate nel PDF.
+	Drag a guide to move it. Drag it back onto a ruler, or off the page, to remove it.	Trascina una guida per spostarla. Riportala su un righello, o fuori dalla pagina, per toglierla.
+	Drag a rectangle around the area to print	Trascina un rettangolo attorno all'area da stampare
+	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	Trascina da un righello su una pagina per mettere una guida: dal righello in alto per una orizzontale, da quello a sinistra per una verticale. Tieni premuto Maiusc mentre la rilasci per metterla su ogni pagina.
+	Drag hotbar	Trascina la barra rapida
+	Drag to move; double-click to put it back	Trascina per spostare; doppio clic per rimetterlo a posto
+	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	Trascina per ruotare attorno. Trascinamento destro o centrale per spostare. La rotellina ingrandisce. Fai clic sul modello per misurare.
+	Drop to add the files	Rilascia per aggiungere i file
+	Drop to open the files	Rilascia per aprire i file
+	Duplicate tab	Duplica scheda
+	EPSG code	Codice EPSG
+	Each set is a text file in	Ogni set è un file di testo in
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Ogni set è un file di testo nella cartella dei set di guide (Preferenze ▸ Unità e guide ▸ Apri cartella). Modificalo con qualsiasi editor di testo, invialo ad altri o metti i loro nella cartella, poi fai clic su Ricarica. Le distanze si misurano dal bordo indicato, così un set si adatta ad altri formati di pagina.
+	Easting	Est
+	Edge shadow removal	Rimozione delle ombre ai bordi
+	Edge snapping	Aggancio ai bordi
+	Edit attachment description	Modifica descrizione dell'allegato
+	Edit description	Modifica descrizione
+	Edit in document	Modifica nel documento
+	Edit measurement	Modifica misura
+	Edit measurement viewport	Modifica vista di misura
+	Edit toolbar	Modifica barra degli strumenti
+	Embedded file "{}": its file specification lacks F or UF	File incorporato "{}": la sua specifica del file non ha F o UF
+	Enable snapping	Attiva aggancio
+	Engine	Motore
+	Enhance	Migliora
+	Enhance Scanned File	Migliora file acquisito
+	Enhance scanned file…	Migliora file acquisito…
+	Enhancing scans… image {d} of {t}	Miglioramento delle scansioni… immagine {d} di {t}
+	Enhancing the scanned pages was cancelled	Il miglioramento delle pagine acquisite è stato annullato
+	Enter known map coordinates for at least three page positions.	Inserisci coordinate note della mappa per almeno tre posizioni della pagina.
+	Enter token PIN	Inserisci il PIN del token
+	Enter valid page numbers	Inserisci numeri di pagina validi
+	Entire PDF document to send: {bytes} bytes	Intero documento PDF da inviare: {bytes} byte
+	Esc leaves full screen	Esc esce dallo schermo intero
+	Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off.	Uniforma la carta, così uno sfondo grigio o ingiallito diventa bianco, e scurisce i tratti deboli. 0 è disattivato.
+	Example set file	File di set di esempio
+	Exporting	Esportazione
+	Extend the docked toolbar along the entire side. Choose a side above to enable.	Estendi la barra degli strumenti agganciata per tutto il lato. Scegli un lato qui sopra per attivarla.
+	Extend to page margin	Estendi fino al margine della pagina
+	Extension length (points)	Lunghezza dell'estensione (punti)
+	Eye strain background: {mode} (click to cycle, right-click for tint settings)	Sfondo per affaticamento visivo: {mode} (clic per cambiare, clic destro per le impostazioni della tinta)
+	Feet	Piedi
+	Feet and inches	Piedi e pollici
+	Feet and inches uses ft as the scale unit.	Piedi e pollici usa ft come unità di scala.
+	Field "{}" on page {p} has no description (TU), and its tag no alternate text	Il campo "{}" a pagina {p} non ha descrizione (TU), e il suo tag non ha testo alternativo
+	Field "{}" on page {p}: its description has no language (Lang)	Campo "{}" a pagina {p}: la sua descrizione non ha lingua (Lang)
+	Figure	Figura
+	File attachment annotation on page {p}: its file specification lacks F or UF	Annotazione allegato a pagina {p}: la sua specifica del file non ha F o UF
+	Files, numbered in this order	File, numerati in questo ordine
+	Filters	Filtri
+	Finish composing text before applying this action.	Finisci di comporre il testo prima di applicare questa azione.
+	Finish measurement	Concludi misura
+	Finished measurements appear here and are saved in the PDF.	Le misure concluse compaiono qui e vengono salvate nel PDF.
+	Fit model	Adatta modello
+	Fit text on one line	Adatta il testo su una riga
+	Fixup: {fixup}	Correzione: {fixup}
+	Flags	Flag
+	Flatbed	Piano
+	Flatten curved page	Raddrizza pagina curva
+	Flip text up	Capovolgi il testo
+	Float	Mobile
+	Float (drag anywhere)	Mobile (trascina ovunque)
+	Font (unnamed) on page {p} isn't embedded	Il carattere (senza nome) a pagina {p} non è incorporato
+	Font type	Tipo di carattere
+	Font {} on page {p} draws a glyph its font program lacks (code {code})	Il carattere {} a pagina {p} disegna un glifo che il suo programma non ha (codice {code})
+	Font {} on page {p} draws the .notdef glyph (code {code})	Il carattere {} a pagina {p} disegna il glifo .notdef (codice {code})
+	Font {} on page {p} has Differences, but its program has no Unicode (3,1) cmap	Il carattere {} a pagina {p} ha Differences, ma il suo programma non ha una cmap Unicode (3,1)
+	Font {} on page {p} has no CIDToGIDMap	Il carattere {} a pagina {p} non ha CIDToGIDMap
+	Font {} on page {p} has no CMap (Encoding)	Il carattere {} a pagina {p} non ha CMap (Encoding)
+	Font {} on page {p} has no ToUnicode map, and no exception lets it go without one	Il carattere {} a pagina {p} non ha una mappa ToUnicode, e nessuna eccezione permette di farne a meno
+	Font {} on page {p} is a non-symbolic TrueType font with no Encoding	Il carattere {} a pagina {p} è un TrueType non simbolico senza Encoding
+	Font {} on page {p} is a symbolic TrueType font with an Encoding entry	Il carattere {} a pagina {p} è un TrueType simbolico con una voce Encoding
+	Font {} on page {p} isn't embedded	Il carattere {} a pagina {p} non è incorporato
+	Font {} on page {p}: code {code} in a formula can't be mapped to Unicode	Carattere {} a pagina {p}: il codice {code} in una formula non si può associare a Unicode
+	Font {} on page {p}: code {code} is {w} wide in the font dictionary but {fw} in the font program	Carattere {} a pagina {p}: il codice {code} è largo {w} nel dizionario del carattere ma {fw} nel programma
+	Font {} on page {p}: its CIDFont's Supplement is higher than its CMap's	Carattere {} a pagina {p}: il Supplement del suo CIDFont è più alto di quello della sua CMap
+	Font {} on page {p}: its CIDSet leaves out CID {cid}, which the font program has	Carattere {} a pagina {p}: il suo CIDSet esclude il CID {cid}, che il programma del carattere ha
+	Font {} on page {p}: its CIDSet lists CID {cid}, which the font program lacks	Carattere {} a pagina {p}: il suo CIDSet elenca il CID {cid}, che il programma del carattere non ha
+	Font {} on page {p}: its CIDToGIDMap is neither a stream nor Identity	Carattere {} a pagina {p}: la sua CIDToGIDMap non è né un flusso né Identity
+	Font {} on page {p}: its CMap and CIDFont name different orderings (CIDSystemInfo Ordering)	Carattere {} a pagina {p}: la sua CMap e il CIDFont indicano ordinamenti diversi (CIDSystemInfo Ordering)
+	Font {} on page {p}: its CMap and CIDFont name different registries (CIDSystemInfo Registry)	Carattere {} a pagina {p}: la sua CMap e il CIDFont indicano registri diversi (CIDSystemInfo Registry)
+	Font {} on page {p}: its CMap uses CMap {cmap}, which isn't predefined	Carattere {} a pagina {p}: la sua CMap usa la CMap {cmap}, che non è predefinita
+	Font {} on page {p}: its CMap uses an embedded CMap, not a predefined one	Carattere {} a pagina {p}: la sua CMap usa una CMap incorporata, non una predefinita
+	Font {} on page {p}: its CMap {cmap} is neither predefined nor embedded	Carattere {} a pagina {p}: la sua CMap {cmap} non è né predefinita né incorporata
+	Font {} on page {p}: its CMap's WMode differs from the one in the CMap stream	Carattere {} a pagina {p}: il WMode della sua CMap differisce da quello del flusso CMap
+	Font {} on page {p}: its CharSet leaves out glyph {glyph}, which the font program has	Carattere {} a pagina {p}: il suo CharSet esclude il glifo {glyph}, che il programma del carattere ha
+	Font {} on page {p}: its CharSet lists glyph {glyph}, which the font program lacks	Carattere {} a pagina {p}: il suo CharSet elenca il glifo {glyph}, che il programma del carattere non ha
+	Font {} on page {p}: its Differences name glyph {glyph}, which isn't in the Adobe Glyph List	Carattere {} a pagina {p}: le sue Differences indicano il glifo {glyph}, che non è nell'Adobe Glyph List
+	Font {} on page {p}: its Encoding dictionary has no BaseEncoding	Carattere {} a pagina {p}: il suo dizionario Encoding non ha BaseEncoding
+	Font {} on page {p}: its ToUnicode map maps code {code} to U+0000	Carattere {} a pagina {p}: la sua mappa ToUnicode associa il codice {code} a U+0000
+	Font {} on page {p}: its ToUnicode map maps code {code} to {u}	Carattere {} a pagina {p}: la sua mappa ToUnicode associa il codice {code} a {u}
+	Font {} on page {p}: its TrueType program has no Unicode (3,1) or Mac Roman (1,0) cmap	Carattere {} a pagina {p}: il suo programma TrueType non ha una cmap Unicode (3,1) o Mac Roman (1,0)
+	Font {} on page {p}: its TrueType program has no cmap	Carattere {} a pagina {p}: il suo programma TrueType non ha cmap
+	Font {} on page {p}: its TrueType program has several cmaps but no Symbol (3,0) one	Carattere {} a pagina {p}: il suo programma TrueType ha diverse cmap ma nessuna Symbol (3,0)
+	Font {} on page {p}: its encoding {enc} is neither MacRomanEncoding nor WinAnsiEncoding	Carattere {} a pagina {p}: la sua codifica {enc} non è né MacRomanEncoding né WinAnsiEncoding
+	Font {} on page {p}: no Unicode or Mac Roman cmap of its program finds glyph {glyph} (code {code})	Carattere {} a pagina {p}: nessuna cmap Unicode o Mac Roman del suo programma trova il glifo {glyph} (codice {code})
+	Fonts not embedded	Caratteri non incorporati
+	For scripts and AI agents	Per script e agenti IA
+	For the rulers, the grid, page sizes and margins. Clicking the corner between the rulers steps to the next unit.	Per i righelli, la griglia, i formati di pagina e i margini. Un clic sull'angolo tra i righelli passa all'unità successiva.
+	Form mode	Modalità modulo
+	Format line	Riga di formato
+	Format lines	Righe di formato
+	Fraction	Frazione
+	Freehand-Highlight	Evidenziazione a mano libera
+	From page	Dalla pagina
+	Full screen fills the screen with one page at a time	Lo schermo intero mostra una pagina alla volta a tutto schermo
+	Full screen mode with menu bar	Schermo intero con barra dei menu
+	Full-side strip	Striscia per tutto il lato
+	General & Interface	Generale e interfaccia
+	Geographic	Geografico
+	Geospatial map	Mappa geospaziale
+	Grads	Gradi centesimali
+	Graphic:	Grafica:
+	Gray images	Immagini in scala di grigi
+	Grayscale Document	Documento in scala di grigi
+	Grey	Grigio
+	Grid lines	Linee della griglia
+	Grid offset from left edge	Scostamento della griglia dal bordo sinistro
+	Grid offset from top edge	Scostamento della griglia dal bordo superiore
+	Group name	Nome del gruppo
+	Guide properties	Proprietà della guida
+	Guide set “{name}” hidden	Set di guide “{name}” nascosto
+	Guide set “{name}” shown	Set di guide “{name}” mostrato
+	Guide sets	Set di guide
+	Guide sets can't be saved in the web version	I set di guide non si possono salvare nella versione web
+	Guides with a colour or thickness of their own (right-click a guide, or set it in a guide-set file) keep it.	Le guide con un colore o uno spessore propri (clic destro su una guida, o impostati in un file di set di guide) li mantengono.
+	Hairlines	Linee sottili
+	Header and footer text	Testo di intestazione e piè di pagina
+	Hebrew	Ebraico
+	Hectares	Ettari
+	Height between lines	Altezza tra le righe
+	Held for a capture	Trattenuto per un'acquisizione
+	Hide community card	Nascondi scheda della comunità
+	Hide guide sets	Nascondi set di guide
+	Highest version	Versione più alta
+	Highlight Style	Stile di evidenziazione
+	Horizontal coordinates	Coordinate orizzontali
+	Horizontal offset from centre	Scostamento orizzontale dal centro
+	Hotbar settings	Impostazioni della barra rapida
+	Hotbar settings / add tools	Impostazioni della barra rapida / aggiungi strumenti
+	Hotbar tools	Strumenti della barra rapida
+	ICP-Brasil Seal	Sigillo ICP-Brasil
+	Image resolution	Risoluzione delle immagini
+	Import Certificates	Importa certificati
+	Import bookmarks	Importa segnalibri
+	Import certificates…	Importa certificati…
+	In a bar at the top	In una barra in alto
+	In a folder I choose	In una cartella che scelgo io
+	In the rail	Nella barra laterale
+	Include the grid settings	Includi le impostazioni della griglia
+	Inherit Zoom	Eredita zoom
+	Insert from clipboard	Inserisci dagli appunti
+	Insert pages from clipboard	Inserisci pagine dagli appunti
+	Insert pages from the clipboard	Inserisci pagine dagli appunti
+	Interactive JavaScript menus require the desktop application	I menu JavaScript interattivi richiedono l'applicazione desktop
+	Invert middle-button drag	Inverti il trascinamento col tasto centrale
+	Issued by {issuer}	Rilasciato da {issuer}
+	Issued by:	Rilasciato da:
+	Italic is determined by the selected document font	Il corsivo dipende dal carattere del documento scelto
+	Its certificate chains to {} in the trust list “{}”.	Il suo certificato risale a {} nell'elenco attendibile “{}”.
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	La sua identificazione {standard} non si è potuta mantenere, quindi il file non dichiara più di essere conforme a {standard}.
+	Its {standard} identification was written back on its own.	La sua identificazione {standard} è stata riscritta da sola.
+	JPEG 2000 pictures need PDF 1.5, newer than {} allows	Le immagini JPEG 2000 richiedono PDF 1.5, più recente di quanto {} permetta
+	JavaScript and actions	JavaScript e azioni
+	Joins line breaks and reduces the font size only if needed to fit the box.	Unisce gli a capo e riduce la dimensione del carattere solo se serve per stare nel riquadro.
+	Keep trailing zeros or denominator	Mantieni zeri finali o denominatore
+	Keychain  ·	Portachiavi  ·
+	Kilometres	Chilometri
+	Latitude	Latitudine
+	Layers (optional content) need PDF 1.5, newer than {} allows	I livelli (contenuto opzionale) richiedono PDF 1.5, più recente di quanto {} permetta
+	Layout & Sizing	Disposizione e dimensioni
+	Least bleed	Abbondanza minima
+	Least resolution	Risoluzione minima
+	Left image	Immagine sinistra
+	Left margin	Margine sinistro
+	Left to right (LTR)	Da sinistra a destra (LTR)
+	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	Schiarisce le ombre lungo i bordi della scansione, come la piega di un libro o il bordo scuro di una fotocopiatrice
+	Limit characters:	Limita caratteri:
+	Line Style	Stile della linea
+	Line Thickness	Spessore della linea
+	Line ending {n}	Terminazione della linea {n}
+	Line width	Spessore della linea
+	Link Type	Tipo di collegamento
+	Link annotation on page {p} has no description (Contents)	L'annotazione di collegamento a pagina {p} non ha descrizione (Contents)
+	Longitude	Longitudine
+	Look	Aspetto
+	Loupe Tool	Strumento lente
+	Loupe tool	Strumento lente
+	Make searchable (recognize text)	Rendi ricercabile (riconosci il testo)
+	Map accuracy	Precisione della mappa
+	Map boundary	Contorno della mappa
+	Map coordinate system	Sistema di coordinate della mappa
+	Map coordinates	Coordinate della mappa
+	Map registration needs control points.	La georeferenziazione della mappa richiede punti di controllo.
+	Mark the selected text instead	Marca invece il testo selezionato
+	MarkInfo Suspects is true: the tags are marked as unreliable	MarkInfo Suspects è true: i tag sono indicati come non affidabili
+	Marked content	Contenuto marcato
+	Markup text	Testo di marcatura
+	Measure 3D	Misura 3D
+	Measure 3D model	Misura modello 3D
+	Measure diameter	Misura diametro
+	Measure radius	Misura raggio
+	Measurement error	Errore di misura
+	Measuring…	Misurazione…
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	Il flusso di metadati {object} scrive lo spazio dei nomi {namespace} con il prefisso {written}, non {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	Il flusso di metadati {object} scrive lo spazio dei nomi {namespace} senza prefisso, non con {prefix}
+	Metres	Metri
+	Miles	Miglia
+	Millimetres	Millimetri
+	Modes	Modalità
+	Most spot colours	La maggior parte dei colori spot
+	Move line point	Sposta punto della linea
+	Move the format bar	Sposta la barra di formato
+	Move to another group	Sposta in un altro gruppo
+	Move unit down	Sposta unità in basso
+	Move unit up	Sposta unità in alto
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Sposta le pagine di ogni foglio verso la piega di tanto in più rispetto al foglio esterno, così i margini coincidono quando il libretto è piegato e rifilato.
+	My stamps	I miei timbri
+	Nautical miles	Miglia nautiche
+	Navigation rail side	Lato della barra di navigazione
+	Network address	Indirizzo di rete
+	New group	Nuovo gruppo
+	New tab in group	Nuova scheda nel gruppo
+	New viewport	Nuova vista
+	No free file name for {name}	Nessun nome di file libero per {name}
+	No guide set has the shortcut {n}	Nessun set di guide ha la scorciatoia {n}
+	No problems found	Nessun problema trovato
+	No saved measurements in this view.	Nessuna misura salvata in questa vista.
+	No saved sets yet	Ancora nessun set salvato
+	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	Ancora nessun set salvato. Clic destro su un righello ▸ Salva guide come set…, oppure metti un file di set nella cartella.
+	No scanned pages were cleaned up.	Nessuna pagina acquisita è stata pulita.
+	No scanner found	Nessuno scanner trovato
+	No scanners were found. Check that the scanner is on and connected, or enter its network address.	Non è stato trovato nessuno scanner. Controlla che lo scanner sia acceso e collegato, oppure inserisci il suo indirizzo di rete.
+	Northing	Nord
+	Nothing was numbered: {reason}	Non è stato numerato niente: {reason}
+	Number format	Formato numerico
+	Numbered copies are written; the original files are not changed.	Vengono scritte copie numerate; i file originali non vengono modificati.
+	OCR options	Opzioni OCR
+	OfficinaPDF {c} is up to date.	OfficinaPDF {c} è aggiornato.
+	OfficinaPDF's checks found no problems for {level}. This is not a validator result.	I controlli di OfficinaPDF non hanno trovato problemi per {level}. Non è il risultato di un validatore.
+	OfficinaPDF's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	I controlli di OfficinaPDF ora non trovano problemi per {level}. Non è il risultato di un validatore. Salva per mantenere le modifiche.
+	On every page	Su ogni pagina
+	Only send if you trust this document and destination. The entire PDF leaves this computer.	Invia solo se ti fidi di questo documento e della destinazione. L'intero PDF lascia questo computer.
+	Only text fields and check boxes with one export value can be copied into a grid	Nella griglia si possono copiare solo campi di testo e caselle di controllo con un solo valore di esportazione
+	Only web (http, https) and email addresses open, and OfficinaPDF asks first, as for other links.	Si aprono solo indirizzi web (http, https) ed email, e OfficinaPDF chiede prima, come per gli altri collegamenti.
+	Open Units and guides	Apri Unità e guide
+	Open web and email addresses written in the page text	Apri gli indirizzi web ed email scritti nel testo della pagina
+	OpenType font programs need PDF 1.6, newer than {} allows	I programmi dei caratteri OpenType richiedono PDF 1.6, più recente di quanto {} permetta
+	Opening local files from JavaScript is unavailable on the web	L'apertura di file locali da JavaScript non è disponibile sul web
+	Operation:	Operazione:
+	Optimizing	Ottimizzazione
+	Optimizing… reading page {d} of {t}	Ottimizzazione… lettura della pagina {d} di {t}
+	Optimizing… reading the pages	Ottimizzazione… lettura delle pagine
+	Optional content configuration {n} has no Name	La configurazione di contenuto opzionale {n} non ha Name
+	Origin:	Origine:
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Originale: {n} pagine. Sostituzione: pagine da {a} a {b} di {m}.
+	Output intents with profiles don't all share one profile	Gli intenti di output con profilo non condividono tutti lo stesso profilo
+	Overlay text source	Origine del testo sovrapposto
+	PDF/A and PDF/UA	PDF/A e PDF/UA
+	PDF/A embeds the output intent's ICC profile: choose a profile file	PDF/A incorpora il profilo ICC dell'intento di output: scegli un file di profilo
+	PDF/A problems	Problemi PDF/A
+	PDF/X-4 embeds the printing condition's ICC profile: choose a profile file	PDF/X-4 incorpora il profilo ICC della condizione di stampa: scegli un file di profilo
+	Page Background & Tint	Sfondo e tinta della pagina
+	Page Setup…	Imposta pagina…
+	Page X	X pagina
+	Page Y	Y pagina
+	Page actions	Azioni della pagina
+	Page background: {mode} (click to cycle, right-click for tint settings)	Sfondo della pagina: {mode} (clic per cambiare, clic destro per le impostazioni della tinta)
+	Page content	Contenuto della pagina
+	Page length	Lunghezza della pagina
+	Page navigation controls	Comandi di navigazione delle pagine
+	Page navigation controls moved to the rail	Comandi di navigazione delle pagine spostati nella barra laterale
+	Page navigation controls moved to the top bar	Comandi di navigazione delle pagine spostati nella barra in alto
+	Page number format	Formato del numero di pagina
+	Page order	Ordine delle pagine
+	Page setup dialog is not available on this system.	La finestra Imposta pagina non è disponibile su questo sistema.
+	Page templates	Modelli di pagina
+	Page {pages}	Pagina {pages}
+	Page {page}: {reading} {label}	Pagina {page}: {reading} {label}
+	Page {page}: {reason}	Pagina {page}: {reason}
+	Page {page}: {what}.	Pagina {page}: {what}.
+	Page {p} has a trap network annotation (TrapNet)	La pagina {p} ha un'annotazione di rete di abbondanza (TrapNet)
+	Page {p} has annotations and tabs in {} order, not structure order (S)	La pagina {p} ha annotazioni e tabulazione in ordine {}, non in ordine di struttura (S)
+	Page {p} has annotations but no tab order (Tabs)	La pagina {p} ha annotazioni ma nessun ordine di tabulazione (Tabs)
+	Page {p}: {n} artifact inside tagged content	Pagina {p}: {n} artefatto dentro contenuto con tag
+	Page {p}: {n} artifacts inside tagged content	Pagina {p}: {n} artefatti dentro contenuto con tag
+	Page {p}: {n} tagged content item inside an artifact	Pagina {p}: {n} elemento con tag dentro un artefatto
+	Page {p}: {n} tagged content items inside an artifact	Pagina {p}: {n} elementi con tag dentro un artefatto
+	Page {} has a boundary smaller than 3 or larger than 14400 units	La pagina {} ha un contorno più piccolo di 3 o più grande di 14400 unità
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	La pagina {} ha trasparenza ma nessuno spazio colore di fusione indipendente dal dispositivo né intento di output PDF/A
+	Page {}'s TrimBox, BleedBox and CropBox don't overlap	TrimBox, BleedBox e CropBox della pagina {} non si sovrappongono
+	Pages to read	Pagine da leggere
+	Pages without a TrimBox	Pagine senza TrimBox
+	Pages {pages}	Pagine {pages}
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Lo spostamento o lo scorrimento automatico con il tasto centrale (rotellina) muove la pagina nell'altro senso.
+	Paper size	Formato della carta
+	Perpendicular	Perpendicolare
+	Pick page position	Scegli la posizione sulla pagina
+	Picture	Immagine
+	Pictures	Immagini
+	Pin tab	Fissa scheda
+	Place caption	Posiziona didascalia
+	Placed size	Dimensione posizionata
+	Please enter the token PIN to sign.	Inserisci il PIN del token per firmare.
+	Plugins are sandboxed WebAssembly packages. They survive OfficinaPDF updates as long as their API version is supported.	I plugin sono pacchetti WebAssembly isolati. Restano dopo gli aggiornamenti di OfficinaPDF finché la loro versione API è supportata.
+	Precision	Precisione
+	Preflight report	Rapporto di verifica preliminare
+	Prepare grouped text	Prepara testo raggruppato
+	Preset Swatches	Campioni predefiniti
+	Print pages	Stampa pagine
+	Printer's mark annotation on page {p} is in the structure tree	L'annotazione di segno di stampa a pagina {p} è nell'albero della struttura
+	Prints only the area you dragged on the page, fitted to the sheet without stretching.	Stampa solo l'area trascinata sulla pagina, adattata al foglio senza deformarla.
+	Profile: {profile}	Profilo: {profile}
+	Projected	Proiettato
+	Projected coordinate matrix	Matrice delle coordinate proiettate
+	Pure Black	Nero puro
+	Quantity	Quantità
+	Radius / diameter	Raggio / diametro
+	Re-reading the page…	Rilettura della pagina…
+	Re-reading the region…	Rilettura della regione…
+	Reading the drawing for snapping…	Lettura del disegno per l'aggancio…
+	Real distance	Distanza reale
+	Real length	Lunghezza reale
+	Recognizing text	Riconoscimento del testo
+	Redacted area	Area oscurata
+	Reference captured. Enter its real length below.	Riferimento acquisito. Inserisci qui sotto la sua lunghezza reale.
+	Reference length (page points)	Lunghezza di riferimento (punti della pagina)
+	Reference length must be positive.	La lunghezza di riferimento deve essere positiva.
+	Reference preview	Anteprima del riferimento
+	Registration residual	Residuo della georeferenziazione
+	Remove JavaScript and actions	Rimuovi JavaScript e azioni
+	Remove boundary point	Rimuovi punto di contorno
+	Remove control point	Rimuovi punto di controllo
+	Remove from group	Rimuovi dal gruppo
+	Remove from hotbar	Rimuovi dalla barra rapida
+	Remove measurement viewport	Rimuovi vista di misura
+	Remove scan speckle	Rimuovi i puntini della scansione
+	Remove unit	Rimuovi unità
+	Remove viewport	Rimuovi vista
+	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	Rimuove i puntini scuri isolati come polvere e disturbi dello scanner. È l'unico filtro che accettano le scansioni in bianco e nero.
+	Replace it	Sostituiscilo
+	Replace this document's guides with the set's, to move and change them	Sostituisci le guide di questo documento con quelle del set, per spostarle e cambiarle
+	Replaces this header and footer, and no other.	Sostituisce questa intestazione e piè di pagina, e nessun'altra.
+	Reset caption	Reimposta didascalia
+	Restore defaults	Ripristina predefiniti
+	Right margin	Margine destro
+	Right to left (RTL)	Da destra a sinistra (RTL)
+	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	Clic destro su una guida per un colore, Proprietà… (colore, spessore, etichetta, ogni pagina) ed Elimina. Anche il doppio clic apre le Proprietà.
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Clic destro su un righello ▸ Salva guide come set… conserva le guide, l'unità e, se vuoi, la griglia con un nome e una scorciatoia. {first} … {last} mostra e nasconde un set su qualsiasi documento; Modifica nel documento lo ritrasforma in guide che puoi spostare.
+	Role map entry {} leads round in a circle	La voce della mappa dei ruoli {} gira in tondo
+	Rounded	Arrotondato
+	Rule	Regola
+	Rulers, guides and grid	Righelli, guide e griglia
+	Rules	Regole
+	Runs the Accessibility Checker's rules	Esegue le regole del controllo di accessibilità
+	Save changes to “{name}” before quitting?	Salvare le modifiche a “{name}” prima di uscire?
+	Save copies	Salva copie
+	Save guides as a set	Salva guide come set
+	Save guides as a set…	Salva guide come set…
+	Save measurement	Salva misura
+	Saved guide set to {path}	Set di guide salvato in {path}
+	Saved measurements keep their original scale.	Le misure salvate mantengono la loro scala originale.
+	Saved measurements: {n}	Misure salvate: {n}
+	Saved signatures	Firme salvate
+	Saves the guides, the unit and, if ticked, the grid as one set: a text file in the guide-set folder that can be edited, copied and shared.	Salva le guide, l'unità e, se spuntata, la griglia come un unico set: un file di testo nella cartella dei set di guide che si può modificare, copiare e condividere.
+	Scale description	Descrizione della scala
+	Scan next page	Acquisisci pagina successiva
+	Scanned pages are already being enhanced	Le pagine acquisite sono già in fase di miglioramento
+	Scanner's full area	Area completa dello scanner
+	Scanning isn't available in the web version	L'acquisizione non è disponibile nella versione web
+	Scanning was stopped	L'acquisizione è stata interrotta
+	Search all tools…	Cerca tra tutti gli strumenti…
+	Search for	Cerca
+	Search settings…	Cerca nelle impostazioni…
+	Searching…	Ricerca…
+	Security handler	Gestore di sicurezza
+	Select one field to copy it into a grid	Seleziona un campo per copiarlo in una griglia
+	Select the text it should mark first	Seleziona prima il testo che deve marcare
+	Selected area	Area selezionata
+	Selected link	Collegamento selezionato
+	Selected object	Oggetto selezionato
+	Selected objects	Oggetti selezionati
+	Selected points: {n}	Punti selezionati: {n}
+	Selected unit	Unità selezionata
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Sceglie formato e orientamento della carta dal driver della stampante. Per vassoio della carta, qualità di stampa o altre impostazioni del driver, usa Proprietà…
+	Sensitivity (screen pixels)	Sensibilità (pixel dello schermo)
+	Separate display coordinate system	Sistema di coordinate di visualizzazione separato
+	Separate vertical units	Unità verticali separate
+	Separation colour spaces named {} differ in their alternate space or tint transform	Gli spazi colore di separazione chiamati {} differiscono per spazio alternativo o trasformazione di tinta
+	Set Trapped to False	Imposta Trapped su False
+	Set Trapped to True	Imposta Trapped su True
+	Set missing TrimBoxes from the CropBox	Imposta i TrimBox mancanti dal CropBox
+	Show circle	Mostra cerchio
+	Show grid	Mostra griglia
+	Show guides	Mostra guide
+	Show tab numbers	Mostra numeri delle schede
+	Signature actions	Azioni della firma
+	Signature photo	Foto della firma
+	Signature preview	Anteprima della firma
+	Signatures made under a trusted certificate are shown as valid. Trust only certificates from a source you trust, and compare each fingerprint with the one its authority publishes.	Le firme fatte con un certificato attendibile vengono mostrate come valide. Considera attendibili solo certificati di una fonte di cui ti fidi, e confronta ogni impronta con quella pubblicata dalla sua autorità.
+	Signed and saved to {path}. The document changed while the signature was being approved; those changes aren't in the signed file.	Firmato e salvato in {path}. Il documento è cambiato mentre la firma veniva approvata; quelle modifiche non sono nel file firmato.
+	Silhouettes	Sagome
+	Single checks	Controlli singoli
+	Skip	Salta
+	Snap	Aggancia
+	Snap to grid	Aggancia alla griglia
+	Snapshot area	Area dell'istantanea
+	Some content could not be read for device colour	Alcuni contenuti non si sono potuti leggere per il colore del dispositivo
+	Some soft masks or pattern paints need a visibility check before snapping.	Alcune maschere morbide o pitture a motivo richiedono un controllo di visibilità prima dell'aggancio.
+	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Spaziatura, scostamento, suddivisioni, colore e spessore sono in Preferenze ▸ Unità e guide.
+	Special:	Speciale:
+	Split by	Dividi per
+	Split view documents	Documenti in vista divisa
+	Spot colour {}	Colore spot {}
+	Spot colours	Colori spot
+	Square US survey feet	Piedi quadrati topografici USA
+	Square kilometres	Chilometri quadrati
+	Square metres	Metri quadrati
+	Square miles	Miglia quadrate
+	Standard fonts; text outside Windows-1252 isn't supported yet.	Caratteri standard; il testo fuori da Windows-1252 non è ancora supportato.
+	Standard structure type {} is remapped to {to}	Il tipo di struttura standard {} è rimappato su {to}
+	Start number	Numero iniziale
+	Step to add	Passo da aggiungere
+	Stick to a side:	Attacca a un lato:
+	Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight	Raddrizza una pagina curva, piegata o fotografata di sbieco, così le righe di testo diventano dritte
+	Straighten pages scanned sideways or upside down	Raddrizza le pagine acquisite di lato o capovolte
+	Straighten skewed text lines	Raddrizza le righe di testo storte
+	Strategy	Strategia
+	Structure type {} doesn't map to a standard type	Il tipo di struttura {} non corrisponde a un tipo standard
+	Submit FDF data	Invia dati FDF
+	Submit PDF document	Invia documento PDF
+	Submit XFDF data	Invia dati XFDF
+	Subtle background	Sfondo tenue
+	Suffix	Suffisso
+	Summary: {errors} errors, {warnings} warnings, {info} information	Riepilogo: {errors} errori, {warnings} avvisi, {info} informazioni
+	Supported files	File supportati
+	Surfaces	Superfici
+	Switch to List view to change the pages it takes	Passa alla vista Elenco per cambiare le pagine che prende
+	Tab group	Gruppo di schede
+	Table cells	Celle della tabella
+	Tag properties	Proprietà del tag
+	Text box actions	Azioni della casella di testo
+	Text box width	Larghezza della casella di testo
+	Text box width in millimetres	Larghezza della casella di testo in millimetri
+	Text height (points)	Altezza del testo (punti)
+	Text in the font {} uses the Private Use Area without ActualText	Il testo nel carattere {} usa l'Area di uso privato senza ActualText
+	That isn't a scanner address	Non è un indirizzo di scanner
+	The ICC profile {} isn't a CMYK profile, which PDF/X-1a needs	Il profilo ICC {} non è un profilo CMYK, che serve a PDF/X-1a
+	The ICC profile {} isn't a gray, RGB or CMYK profile	Il profilo ICC {} non è un profilo grigio, RGB o CMYK
+	The ICC profile {} isn't an output (printer) profile	Il profilo ICC {} non è un profilo di output (stampante)
+	The ICC profile {} isn't an output or display profile	Il profilo ICC {} non è un profilo di output o di schermo
+	The PDF/X output intent has neither an embedded profile nor a characterization in the ICC registry	L'intento di output PDF/X non ha né un profilo incorporato né una caratterizzazione nel registro ICC
+	The PDF/X output intent has no OutputConditionIdentifier	L'intento di output PDF/X non ha OutputConditionIdentifier
+	The PDF/X output intent has no embedded profile (DestOutputProfile)	L'intento di output PDF/X non ha un profilo incorporato (DestOutputProfile)
+	The Trapped key and the metadata's pdf:Trapped disagree	La chiave Trapped e pdf:Trapped dei metadati non concordano
+	The XFA form requires dynamic rendering (dynamicRender)	Il modulo XFA richiede il rendering dinamico (dynamicRender)
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Il contenitore degli schemi di estensione XMP nel flusso di metadati {object} non contiene rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Il contenitore degli schemi di estensione XMP nel flusso di metadati {object} contiene {found}, non un solo rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	Lo schema di estensione XMP {schema} nel flusso di metadati {object} descrive {item} con una voce {entry} vuota
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	Lo schema di estensione XMP {schema} nel flusso di metadati {object} descrive {item} senza una voce {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	Lo schema di estensione XMP {schema} nel flusso di metadati {object} ha una voce {entry} vuota
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	Lo schema di estensione XMP {schema} nel flusso di metadati {object} non ha la voce {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	La proprietà XMP {property} nel flusso di metadati {object} dovrebbe avere il tipo di valore {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	La proprietà XMP {property} nel flusso di metadati {object}, scritta {written}, dovrebbe avere il tipo di valore {type}
+	The bleed is {} mm on its narrowest side	L'abbondanza è di {} mm sul lato più stretto
+	The bookmarks have no language: the document sets none (Lang)	I segnalibri non hanno lingua: il documento non ne imposta nessuna (Lang)
+	The browser's print dialog decides copies, two-sided printing and colour.	La finestra di stampa del browser decide copie, stampa fronte-retro e colore.
+	The catalog has no metadata stream (XMP)	Il catalogo non ha un flusso di metadati (XMP)
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Lo scorrimento sposta troppo le pagine del foglio più interno per così tante pagine. Riduci lo scorrimento.
+	The date language can't be used.	La lingua della data non si può usare.
+	The date pattern can't be used.	Il modello della data non si può usare.
+	The default optional content configuration (D) has no Name	La configurazione predefinita del contenuto opzionale (D) non ha Name
+	The display datum transformation is approximate.	La trasformazione del datum di visualizzazione è approssimata.
+	The dock does not allow that change to this panel	Il pannello agganciato non permette questa modifica a questo pannello
+	The document can't be converted: {}	Il documento non si può convertire: {}
+	The document changed while its text was being recognized, so nothing was added. Run Recognize text again.	Il documento è cambiato mentre se ne riconosceva il testo, quindi non è stato aggiunto niente. Esegui di nuovo Riconosci testo.
+	The document changed. Reopen Document Properties to edit the current version.	Il documento è cambiato. Riapri Proprietà documento per modificare la versione attuale.
+	The document doesn't say whether it is trapped (Trapped)	Il documento non dice se ha l'abbondanza (Trapped)
+	The document has no structure tree: it isn't tagged	Il documento non ha un albero della struttura: non ha tag
+	The document information and the metadata name different PDF/X versions	I dati del documento e i metadati indicano versioni PDF/X diverse
+	The document information doesn't identify the file as {}	I dati del documento non identificano il file come {}
+	The document is encrypted: open it with its permissions password to remove the security	Il documento è cifrato: aprilo con la password dei permessi per togliere la protezione
+	The document isn't marked as tagged (MarkInfo /Marked true)	Il documento non è indicato come con tag (MarkInfo /Marked true)
+	The document refused these properties. Correct them and try again.	Il documento ha rifiutato queste proprietà. Correggile e riprova.
+	The document sets no language (Lang), and neither do its tags	Il documento non imposta una lingua (Lang), e nemmeno i suoi tag
+	The document uses CMYK colour: choose the ICC profile of a CMYK printing condition for its output intent	Il documento usa colore CMYK: scegli il profilo ICC di una condizione di stampa CMYK per il suo intento di output
+	The document uses both H and numbered headings (H1–H6)	Il documento usa sia H sia titoli numerati (H1–H6)
+	The document's XMP metadata held the redacted text and was removed.	I metadati XMP del documento contenevano il testo oscurato e sono stati rimossi.
+	The document's language (Lang) {} isn't a language tag	La lingua del documento (Lang) {} non è un tag di lingua
+	The edited text is set in {font} instead of its own font.	Il testo modificato usa {font} invece del suo carattere.
+	The field table could not be added.	Non è stato possibile aggiungere la tabella dei campi.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Il file non inizia con una riga di intestazione da %PDF-1.0 a %PDF-1.7
+	The file has a reference XObject (Ref)	Il file ha un XObject di riferimento (Ref)
+	The file header isn't followed by a comment of four bytes above 127	L'intestazione del file non è seguita da un commento di quattro byte sopra 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	L'identificatore del file (ID) nel trailer non è composto da due stringhe non vuote
+	The file is PDF {v}, not PDF 2.0	Il file è PDF {v}, non PDF 2.0
+	The file is PDF {}	Il file è PDF {}
+	The file is PDF {}, newer than the profile allows	Il file è PDF {}, più recente di quanto il profilo permetta
+	The file is encrypted but its encryption dictionary has no permissions (P)	Il file è cifrato ma il suo dizionario di cifratura non ha permessi (P)
+	The file trailer has no document ID	Il trailer del file non ha un ID documento
+	The first page is numbered {label}.	La prima pagina ha il numero {label}.
+	The font {} has characters with no Unicode value	Il carattere {} ha caratteri senza valore Unicode
+	The font {} maps characters to U+0000, U+FEFF or U+FFFE	Il carattere {} associa caratteri a U+0000, U+FEFF o U+FFFE
+	The halftone for the colorant {} has no transfer function	Il retino del colorante {} non ha una funzione di trasferimento
+	The height follows the text. Widen the box or use one line to reduce it.	L'altezza segue il testo. Allarga il riquadro o usa una riga sola per ridurla.
+	The language {} isn't a valid language tag	La lingua {} non è un tag di lingua valido
+	The measurement list reached its safety limit.	L'elenco delle misure ha raggiunto il suo limite di sicurezza.
+	The metadata doesn't identify the file as PDF/UA (pdfuaid:part)	I metadati non identificano il file come PDF/UA (pdfuaid:part)
+	The metadata has no PDF/UA revision year (pdfuaid:rev)	I metadati non hanno l'anno di revisione PDF/UA (pdfuaid:rev)
+	The metadata has no language: the document sets none (Lang) and the metadata no xml:lang	I metadati non hanno lingua: il documento non ne imposta (Lang) e i metadati non hanno xml:lang
+	The metadata has no title (dc:title)	I metadati non hanno titolo (dc:title)
+	The metadata has no {}	I metadati non hanno {}
+	The metadata identifies the file as PDF/UA-{n}, not PDF/UA-{want}	I metadati identificano il file come PDF/UA-{n}, non PDF/UA-{want}
+	The model viewport is too narrow to display.	La vista del modello è troppo stretta per essere mostrata.
+	The number of digits must be from 1 to 12.	Il numero di cifre deve essere da 1 a 12.
+	The output intent's profile describes {} colour, but PDF/X-1a needs a CMYK printing condition	Il profilo dell'intento di output descrive colore {}, ma PDF/X-1a richiede una condizione di stampa CMYK
+	The output intent's profile describes {} colour; it must be gray, RGB or CMYK	Il profilo dell'intento di output descrive colore {}; deve essere grigio, RGB o CMYK
+	The output intent's profile has /N {}, which doesn't match its colour space	Il profilo dell'intento di output ha /N {}, che non corrisponde al suo spazio colore
+	The output intent's profile has no device-to-PCS transform (AToB1 or grayTRC)	Il profilo dell'intento di output non ha una trasformazione dispositivo-PCS (AToB1 o grayTRC)
+	The output intent's profile isn't a valid ICC profile	Il profilo dell'intento di output non è un profilo ICC valido
+	The output intent's profile isn't an output (printer) profile	Il profilo dell'intento di output non è un profilo di output (stampante)
+	The output profile can't convert colour to CMYK ({})	Il profilo di output non può convertire il colore in CMYK ({})
+	The page can't be previewed	L'anteprima della pagina non è disponibile
+	The page has both a TrimBox and an ArtBox	La pagina ha sia un TrimBox sia un ArtBox
+	The page has neither a TrimBox nor an ArtBox	La pagina non ha né un TrimBox né un ArtBox
+	The page has no BleedBox	La pagina non ha BleedBox
+	The page has no valid MediaBox	La pagina non ha un MediaBox valido
+	The page is a transparency group	La pagina è un gruppo di trasparenza
+	The pages use {} spot colours	Le pagine usano {} colori spot
+	The photo could not be read.	Non è stato possibile leggere la foto.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Il prefisso e il suffisso possono avere al massimo 128 caratteri, senza # né >>.
+	The printer's paper sizes are still being read	I formati carta della stampante sono ancora in lettura
+	The re-read was cancelled; the words are unchanged	La rilettura è stata annullata; le parole sono invariate
+	The resolution of an image can't be measured	La risoluzione di un'immagine non si può misurare
+	The reverse sides were cancelled: their document was closed.	I retri sono stati annullati: il loro documento è stato chiuso.
+	The role map maps {} in a circle	La mappa dei ruoli associa {} in tondo
+	The scan was stopped: its document was closed.	L'acquisizione è stata interrotta: il suo documento è stato chiuso.
+	The selected scale could not be read.	Non è stato possibile leggere la scala selezionata.
+	The spot colour {} has an alternate that can't be converted to CMYK yet	Il colore spot {} ha un alternativo che non si può ancora convertire in CMYK
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Il colore spot {} di uno spazio colore DeviceN non è nel suo dizionario Colorants
+	The standard structure type {} is mapped to a type that isn't standard	Il tipo di struttura standard {} è associato a un tipo non standard
+	The start number must be at least 1.	Il numero iniziale deve essere almeno 1.
+	The structure type {} isn't standard and isn't mapped to a standard type	Il tipo di struttura {} non è standard e non è associato a un tipo standard
+	The text's own font can't show {chars}, so the edited text is set in {font}.	Il carattere proprio del testo non può mostrare {chars}, quindi il testo modificato usa {font}.
+	The tint transform of the spot colour {} can't be read or evaluated	La trasformazione di tinta del colore spot {} non si può leggere o calcolare
+	The tint transform of the spot colour {} can't be resampled into CMYK exactly	La trasformazione di tinta del colore spot {} non si può ricampionare esattamente in CMYK
+	The token PIN is incorrect.	Il PIN del token non è corretto.
+	The token PIN is locked. PUK is required.	Il PIN del token è bloccato. Serve il PUK.
+	The trailer has no file identifier (ID)	Il trailer non ha un identificatore del file (ID)
+	The value {value} of {key} in {type} is deprecated since PDF {since}	Il valore {value} di {key} in {type} è deprecato da PDF {since}
+	The value {value} of {key} in {type} is from PDF {since}, later than the file's PDF {version}	Il valore {value} di {key} in {type} è di PDF {since}, più recente del PDF {version} del file
+	The viewer preferences have no DisplayDocTitle entry	Le preferenze di visualizzazione non hanno la voce DisplayDocTitle
+	The {} colour space isn't allowed: PDF/X-1a allows only CMYK, gray and spot colour	Lo spazio colore {} non è ammesso: PDF/X-1a ammette solo CMYK, grigio e colori spot
+	The {} extends beyond the BleedBox	Il {} va oltre il BleedBox
+	The {} extends beyond the CropBox	Il {} va oltre il CropBox
+	The {} extends beyond the MediaBox	Il {} va oltre il MediaBox
+	There is more than one PDF/X output intent	C'è più di un intento di output PDF/X
+	There is no PDF/X output intent (GTS_PDFX)	Non c'è un intento di output PDF/X (GTS_PDFX)
+	There is no document to print.	Non c'è nessun documento da stampare.
+	Thinnest line	Linea più sottile
+	This check needs the Accessibility Checker, which isn't available here	Questo controllo richiede il controllo di accessibilità, che qui non è disponibile
+	This document does not allow measurement edits.	Questo documento non permette modifiche alle misure.
+	This document has no guides to save	Questo documento non ha guide da salvare
+	This document lists no layers to show.	Questo documento non elenca livelli da mostrare.
+	This field is read-only, so it can't be signed.	Questo campo è di sola lettura, quindi non si può firmare.
+	This page couldn't be displayed.\n{e}	Non è stato possibile mostrare questa pagina.\n{e}
+	This page has no 3D models.	Questa pagina non ha modelli 3D.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Questo script è troppo lungo da modificare qui ({kib} KiB); se ne mostra l'inizio. Viene mantenuto com'è.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Questa firma porta permessi di certificazione, ma il documento non la indica come sua certificazione, quindi viene controllata come firma di approvazione.
+	Thousands separator	Separatore delle migliaia
+	Tint Strength	Intensità della tinta
+	To page	Alla pagina
+	Toolbar	Barra degli strumenti
+	Toolbar size	Dimensione della barra degli strumenti
+	Top margin	Margine superiore
+	Top-left	In alto a sinistra
+	Translating…	Traduzione…
+	Trapped is {}, but it must be /True or /False	Trapped è {}, ma deve essere /True o /False
+	Trapped key	Chiave Trapped
+	Truncated	Troncato
+	Trust selected ({n})	Considera attendibili i selezionati ({n})
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Disattiva perché solo Ctrl+L (⌘L su macOS) esca dallo schermo intero, come per un chiosco.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Disattiva per mantenere la visualizzazione della pagina, come lo scorrimento continuo, a schermo intero.
+	US survey feet	Piedi topografici USA
+	Unit before value	Unità prima del valore
+	Unit display format	Formato di visualizzazione dell'unità
+	Unit prefix	Prefisso dell'unità
+	Unit suffix	Suffisso dell'unità
+	Unit:	Unità:
+	Units and guides	Unità e guide
+	Units per model unit	Unità per unità del modello
+	Units run from largest to smallest. Later factors convert the remainder.	Le unità vanno dalla più grande alla più piccola. I fattori successivi convertono il resto.
+	Unpin tab	Sblocca scheda
+	Unsupported measurements: {n}	Misure non supportate: {n}
+	Update measurement	Aggiorna misura
+	Updating 3D view…	Aggiornamento della vista 3D…
+	Use WKT definition	Usa definizione WKT
+	Use projected coordinate matrix	Usa la matrice delle coordinate proiettate
+	Use the default look	Usa l'aspetto predefinito
+	Valid from {from} to {to}	Valido dal {from} al {to}
+	Validation	Convalida
+	Verifies the file against the standard, without changing it	Verifica il file rispetto allo standard, senza modificarlo
+	Vertex snapping	Aggancio ai vertici
+	Vertical coordinates	Coordinate verticali
+	Vertical layout	Disposizione verticale
+	Vertical offset from centre	Scostamento verticale dal centro
+	Vertical to horizontal conversion	Conversione da verticale a orizzontale
+	Vertices	Vertici
+	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Vista ▸ Griglia ({grid}) disegna una griglia sulle pagine; Vista ▸ Aggancia alla griglia ({snap}) fa agganciare a essa una guida trascinata.
+	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Vista ▸ Guide ({guides}) le nasconde e le mostra; Vista ▸ Cancella guide toglie le guide di questo documento. Le guide non vengono mai salvate nel PDF.
+	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Vista ▸ Righelli ({rulers}) mostra un righello sopra e accanto alle pagine. Fai clic sull'angolo tra i due per passare all'unità successiva, o clic destro su un righello per sceglierne una.
+	Viewport width and height must be positive.	Larghezza e altezza della vista devono essere positive.
+	WKT definition	Definizione WKT
+	Warm Sepia	Seppia caldo
+	Which header and footer:	Quale intestazione e piè di pagina:
+	Width between lines	Larghezza tra le righe
+	Windows store  ·	Archivio di Windows  ·
+	With the control channel on, ui.state lists every guide (in the set format, and where it lies on screen) and the sets with their files and errors. ui.set document-guides <set as JSON or TOML> replaces the document's guides, guide-set <name>:on|off|toggle shows a set, guide-set-file <set> saves one, and guides, grid and snap-to-grid take on or off.	Con il canale di controllo attivo, ui.state elenca ogni guida (nel formato dei set, e dove si trova sullo schermo) e i set con i loro file ed errori. ui.set document-guides <set come JSON o TOML> sostituisce le guide del documento, guide-set <name>:on|off|toggle mostra un set, guide-set-file <set> ne salva uno, e guides, grid e snap-to-grid accettano on o off.
+	Working	In corso
+	You have version {c}. All releases are listed at {page}.	Hai la versione {c}. Tutte le versioni sono elencate in {page}.
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	un carattere Type 3 non ha larghezze, quindi i suoi glifi sono spaziati dalle loro procedure
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	non è stato possibile calcolare un colore, quindi parte della pagina è dipinta con un colore di riserva
+	a header cell with no Scope, in a table that doesn't use Headers	una cella di intestazione senza Scope, in una tabella che non usa Headers
+	a second {} in its table	un secondo {} nella sua tabella
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	la tabella dei colori di un'immagine è malformata, quindi potrebbe essere disegnata male o non esserlo affatto
+	an older header and footer (replaced with all others on those pages)	un'intestazione e piè di pagina più vecchi (sostituiti con tutti gli altri in quelle pagine)
+	couldn't number {name}: {e}	impossibile numerare {name}: {e}
+	couldn't open {name}: {e}	impossibile aprire {name}: {e}
+	couldn't read {name}: {e}	impossibile leggere {name}: {e}
+	e.g. 192.168.1.20	es. 192.168.1.20
+	guides	guide
+	its ID is another Note's too	il suo ID è anche di un'altra Note
+	its alternate text, actual text or expansion has no language (Lang)	il suo testo alternativo, testo effettivo o espansione non ha lingua (Lang)
+	its language (Lang) isn't a language tag	la sua lingua (Lang) non è un tag di lingua
+	locked field	campo bloccato
+	more than one H heading in it	più di un titolo H al suo interno
+	no ID	nessun ID
+	no language (Lang) on it, above it or on the document	nessuna lingua (Lang) su di esso, sopra di esso o sul documento
+	not allowed directly in a TOC	non ammesso direttamente in un TOC
+	not allowed directly inside {in}	non ammesso direttamente dentro {in}
+	not in a Ruby	non in un Ruby
+	not in a TOC	non in un TOC
+	not in a Table	non in una Table
+	not in a Warichu	non in un Warichu
+	not the first child of its list	non è il primo figlio del suo elenco
+	not the first or last child of its table	non è il primo o l'ultimo figlio della sua tabella
+	on page {p}	a pagina {p}
+	part of the content isn't drawn	parte del contenuto non è disegnata
+	rows both directly in it and in THead, TBody or TFoot	righe sia direttamente al suo interno sia in THead, TBody o TFoot
+	the copy {name} would replace an original	la copia {name} sostituirebbe un originale
+	the file has no content	il file non ha contenuto
+	the file says {size}	il file dice {size}
+	the files come to more than {n} MB at {name}	i file superano {n} MB a {name}
+	the new document could not be opened	non è stato possibile aprire il nuovo documento
+	the numbers run out at {name}	i numeri finiscono a {name}
+	the page flattening model is not installed (reinstall OfficinaPDF, or set PDFCRAFT_MODELS to the folder that holds it)	il modello per raddrizzare le pagine non è installato (reinstalla OfficinaPDF, o imposta PDFCRAFT_MODELS sulla cartella che lo contiene)
+	the range selects more than {limit} pages	l'intervallo seleziona più di {limit} pagine
+	thick	spesso
+	to (of {n})	a (di {n})
+	two copies would be named {name}	due copie si chiamerebbero {name}
+	{first} … {last} shows and hides the set with that shortcut. Set files can be edited in any text editor and shared with others; click Reload after changing them.	{first} … {last} mostra e nasconde il set con quella scorciatoia. I file dei set si possono modificare con qualsiasi editor di testo e condividere; fai clic su Ricarica dopo averli cambiati.
+	{key} in {type} breaks the rule {rule}	{key} in {type} viola la regola {rule}
+	{key} in {type} is a {found}, which is from PDF {since}, later than the file's PDF {version}	{key} in {type} è un {found}, che è di PDF {since}, più recente del PDF {version} del file
+	{key} in {type} is deprecated since PDF {since}	{key} in {type} è deprecato da PDF {since}
+	{key} in {type} is from PDF {since}, later than the file's PDF {version}	{key} in {type} è di PDF {since}, più recente del PDF {version} del file
+	{key} in {type} is {found}, but must be {expected}	{key} in {type} è {found}, ma deve essere {expected}
+	{key} in {type} is {value}, which breaks the rule {rule}	{key} in {type} è {value}, che viola la regola {rule}
+	{key} in {type} is {value}, which is not one of {allowed}	{key} in {type} è {value}, che non è tra {allowed}
+	{key} in {type} matches none of the types it may have ({candidates})	{key} in {type} non corrisponde a nessuno dei tipi che può avere ({candidates})
+	{key} in {type} must be a direct object, not a reference	{key} in {type} deve essere un oggetto diretto, non un riferimento
+	{key} in {type} must be an indirect reference	{key} in {type} deve essere un riferimento indiretto
+	{key} in {type} must be {expected} when {rule}	{key} in {type} deve essere {expected} quando {rule}
+	{key} in {type} refers to object {object}, which doesn't exist	{key} in {type} fa riferimento all'oggetto {object}, che non esiste
+	{key} is not an entry of {type} in the model	{key} non è una voce di {type} nel modello
+	{list} and {last}	{list} e {last}
+	{name} (pinned)	{name} (fissato)
+	{name} already exists	{name} esiste già
+	{name} can't be copied into a grid: only text fields and check boxes with one export value can	{name} non si può copiare in una griglia: si possono solo campi di testo e caselle di controllo con un solo valore di esportazione
+	{name} has no pages	{name} non ha pagine
+	{name} is password-protected	{name} è protetto da password
+	{name} is signed, and numbering it would break the signature	{name} è firmato, e numerarlo romperebbe la firma
+	{name}: Click to collapse, right-click to edit	{name}: clic per comprimere, clic destro per modificare
+	{name}: Click to expand	{name}: clic per espandere
+	{n} pages have render warnings, page {page} first: {what}.	{n} pagine hanno avvisi di disegno, prima la pagina {page}: {what}.
+	{n} pages scanned	{n} pagine acquisite
+	{s} actions run in the JavaScript engine (M6)	{s} azioni eseguite nel motore JavaScript (M6)
+	{type} has {count} elements, but they come in sets of {n}	{type} ha {count} elementi, ma vanno a gruppi di {n}
+	{type} has {count} elements, more than the {max} it allows	{type} ha {count} elementi, più dei {max} ammessi
+	{type} lacks the required entry {key}	A {type} manca la voce obbligatoria {key}
+	{} annotation on page {p} has no description (Contents), and its tag no alternate text	L'annotazione {} a pagina {p} non ha descrizione (Contents), e il suo tag non ha testo alternativo
+	{} annotation on page {p} is in a {ty} tag, not {want}	L'annotazione {} a pagina {p} è in un tag {ty}, non {want}
+	{} annotation on page {p}: its description has no language (Lang)	Annotazione {} a pagina {p}: la sua descrizione non ha lingua (Lang)
+	{} colour can't be converted to CMYK yet	Il colore {} non si può ancora convertire in CMYK
+	{} colour doesn't match the output intent's colour space	Il colore {} non corrisponde allo spazio colore dell'intento di output
+	{} compliance	Conformità {}
+	{} needs the printing condition's ICC profile embedded for RGB or device-independent colour: choose a profile file	{} ha bisogno del profilo ICC della condizione di stampa incorporato per il colore RGB o indipendente dal dispositivo: scegli un file di profilo
+	· not fixable here	· non correggibile qui
+	· password-protected	· protetto da password
+	… and {} more on this page	… e altri {} in questa pagina
+@plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	Pulita la scansione su {n} pagina.|Pulite le scansioni su {n} pagine.
+@plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} immagine è stata lasciata com'era (pagina {p}: {why}).|{n} immagini sono state lasciate com'erano (pagina {p}: {why}, …).
+@plural	{n} page is not a scan.|{n} pages are not scans.	{n} pagina non è una scansione.|{n} pagine non sono scansioni.
+	Up One Level	Su di un livello
+	Project	Progetto
+	Bin path	Percorso del contenitore
+	{selected} of {total} items selected	{selected} di {total} elementi selezionati
+	Icon View	Vista a icone
+	Freeform View	Vista libera
+	New Bin	Nuovo contenitore
+	Sort Icons	Ordina icone
+	User Order	Ordine dell'utente
+	No items match the search	Nessun elemento corrisponde alla ricerca
+	This bin is empty	Questo contenitore è vuoto
+	Thumbnail Size	Dimensione delle miniature
+	Render failed	Disegno non riuscito
+	picked	scelto
+	rejected	scartato
+	Places	Posizioni
+	Volumes	Volumi
+	Recent Folders	Cartelle recenti
+	Desktop	Scrivania
+	Downloads	Download
+	Movies	Filmati
+	Music	Musica
+	Keep in Places	Tieni in Posizioni
+	Add to Favorites	Aggiungi ai preferiti
+	Remove from Places	Rimuovi da Posizioni
+	Show in File Manager	Mostra nel gestore file
+	Clear Recent Folders	Cancella cartelle recenti
+	Restore All	Ripristina tutto
+	Link Media	Collega media
+	Find the missing files, or leave them offline.	Trova i file mancanti, o lasciali non in linea.
+	Clip Name	Nome della clip
+	File Path	Percorso del file
+	Match file properties	Confronta le proprietà del file
+	File Extension	Estensione del file
+	Same File	Stesso file
+	Relink others automatically	Ricollega gli altri automaticamente
+	Search in:	Cerca in:
+	Exact name matches only	Solo nomi esattamente uguali
+	Search finished	Ricerca terminata
+	same file	stesso file
+	matches	corrisponde
+	different file	file diverso
+	No candidates found	Nessun candidato trovato
+	File name differs ({found} vs {wanted})	Il nome del file è diverso ({found} invece di {wanted})
+	Extension differs (.{found} vs .{wanted})	L'estensione è diversa (.{found} invece di .{wanted})
+	Not the same file: {found} bytes, the original had {wanted}	Non è lo stesso file: {found} byte, l'originale ne aveva {wanted}
+	Not the same file: the contents differ	Non è lo stesso file: il contenuto è diverso
+	Can't read the file: {reason}	Impossibile leggere il file: {reason}
+	Candidates	Candidati
+	Locate…	Individua…
+	Link Anyway	Collega comunque
+	Leave Offline	Lascia non in linea
+	Leave All Offline	Lascia tutti non in linea
+	Show Missing	Mostra mancanti
+	Show Modified	Mostra modificati
+	Show Embedded	Mostra incorporati
+	Sort by Name	Ordina per nome
+	Sort by Kind	Ordina per tipo
+	Sort by Status	Ordina per stato
+	Relink…	Ricollega…
+	Relink to Folder…	Ricollega a una cartella…
+	Find Missing Links…	Trova collegamenti mancanti…
+	Update Link	Aggiorna collegamento
+	Reveal in File Manager	Mostra nel gestore file
+	Go to Link	Vai al collegamento
+	Link Info	Informazioni sul collegamento
+	Unreadable	Illeggibile
+	Not followed: {reason}	Non seguito: {reason}
+	the path is on another computer	il percorso è su un altro computer
+	the path names a device, not a file	il percorso indica un dispositivo, non un file
+	the link is not a file path	il collegamento non è un percorso di file
+	the path is not valid	il percorso non è valido
+	Embedded	Incorporato
+	Links Menu	Menu dei collegamenti
+	No links	Nessun collegamento
+	Media missing	Media mancante
+	Path: {path}	Percorso: {path}
+	No link selected	Nessun collegamento selezionato
+	Select Custom Color…	Seleziona colore personalizzato…
+	Color {n}	Colore {n}
+	Hue {hue} degrees, saturation {saturation} %	Tonalità {hue} gradi, saturazione {saturation} %
+	Sample Size:	Dimensione del campione:
+	Point Sample	Campione puntuale
+	{n} by {n} Average	Media {n} per {n}
+	Sample:	Campione:
+	Current Layer	Livello attuale
+	Current & Below	Attuale e sottostanti
+	All Layers No Adjustments	Tutti i livelli senza regolazioni
+	Current & Below No Adjustments	Attuale e sottostanti senza regolazioni
+	Show Sampling Ring	Mostra anello di campionamento
+	Click to sample the foreground color  ·  {key}-click for background	Fai clic per campionare il colore di primo piano  ·  {key}-clic per lo sfondo
+	Set base color to the current color	Imposta il colore base sul colore attuale
+	Harmony colors	Colori armonici
+	Variations	Variazioni
+	Shades	Ombre
+	Tints	Tinte
+	Cool	Freddo
+	Warm	Caldo
+	Muted	Tenue
+	Vivid	Vivace
+	Complementary	Complementare
+	Complementary 2	Complementare 2
+	Split Complementary	Complementare diviso
+	Left Complement	Complemento sinistro
+	Right Complement	Complemento destro
+	Analogous	Analogo
+	Analogous 2	Analogo 2
+	Monochromatic	Monocromatico
+	Triad	Triade
+	Triad 2	Triade 2
+	Triad 3	Triade 3
+	Tetrad	Tetrade
+	Tetrad 2	Tetrade 2
+	Tetrad 3	Tetrade 3
+	Compound	Composto
+	Compound 2	Composto 2
+	High Contrast	Contrasto elevato
+	High Contrast 2	Contrasto elevato 2
+	High Contrast 3	Contrasto elevato 3
+	Pentagram	Pentagramma
+	3D LUT File	File LUT 3D
+	Load 3D LUT…	Carica LUT 3D…
+	Warm Filter	Filtro caldo
+	Cool Filter	Filtro freddo
+	Teal & Orange	Verde acqua e arancio
+	Bleach Bypass	Sbianca bypass
+	Day for Night	Notte americana
+	Mono High Contrast	Monocromatico ad alto contrasto
+	Cross Process	Processo incrociato
+	Pattern: {name}	Motivo: {name}
+	Picture: {name}	Immagine: {name}
+	Edit color	Modifica colore
+	Invalid color	Colore non valido
+	Detach style	Scollega stile
+	Detach variable	Scollega variabile
+	Color styles	Stili di colore
+	Select layers with {name}	Seleziona i livelli con {name}
+	Color Picker…	Selettore colore…
+	Recently Used Colors	Colori usati di recente
+	Hue Cube	Cubo della tonalità
+	Brightness Cube	Cubo della luminosità
+	Color Wheel	Ruota dei colori
+	Grayscale Slider	Cursore della scala di grigi
+	RGB Sliders	Cursori RGB
+	HSB Sliders	Cursori HSB
+	CMYK Sliders	Cursori CMYK
+	Lab Sliders	Cursori Lab
+	Web Color Sliders	Cursori colori web
+	RGB Spectrum	Spettro RGB
+	CMYK Spectrum	Spettro CMYK
+	Grayscale Ramp	Rampa della scala di grigi
+	Current Colors	Colori attuali
+	Color Ramp	Rampa di colore
+	Foreground color	Colore di primo piano
+	Background color	Colore di sfondo
+	Create new swatch	Crea nuovo campione
+	Hex color	Colore esadecimale
+	Color Picker (Foreground Color)	Selettore colore (colore di primo piano)
+	Color Picker (Background Color)	Selettore colore (colore di sfondo)
+	Out of gamut for printing: click for the nearest printable color	Fuori gamma per la stampa: clic per il colore stampabile più vicino
+	Not a web color: click for the nearest web color	Non è un colore web: clic per il colore web più vicino
+	Standard colors	Colori standard
+	Shades of gray	Tonalità di grigio
+	Embedded Profile Mismatch	Profilo incorporato non corrispondente
+	Missing Profile	Profilo mancante
+	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	Il documento “{name}” ha un profilo colore incorporato che non corrisponde allo spazio di lavoro {mode} attuale.
+	The document “{name}” does not have an embedded {mode} profile.	Il documento “{name}” non ha un profilo {mode} incorporato.
+	Working: {working}	Di lavoro: {working}
+	Use the embedded profile ({profile})	Usa il profilo incorporato ({profile})
+	Convert to the working space ({profile})	Converti nello spazio di lavoro ({profile})
+	Discard the embedded profile (don't color manage)	Scarta il profilo incorporato (nessuna gestione del colore)
+	Leave as is (don't color manage)	Lascia com'è (nessuna gestione del colore)
+	Assign working space	Assegna spazio di lavoro
+	Remember this choice for future images	Ricorda questa scelta per le prossime immagini
+	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	Riattiva la domanda con Chiedi se non corrispondono in Modifica › Impostazioni colore.
+	Untagged {mode}	{mode} senza tag
+	Invalid {mode} profile	Profilo {mode} non valido
+	Unnamed {mode} profile	Profilo {mode} senza nome
+	“{profile}” is a {space} profile, not an RGB profile.	“{profile}” è un profilo {space}, non un profilo RGB.
+	“{profile}” can't be used as a display profile: {reason}	“{profile}” non si può usare come profilo dello schermo: {reason}
+	The display profile can't be read: {reason}	Il profilo dello schermo non si può leggere: {reason}
+	{n} of {max} sample points	{n} di {max} punti di campionamento
+	Click to place · Alt-click or drag off-canvas to remove	Clic per posizionare · Alt-clic o trascina fuori dall'area per rimuovere
+	Color Sampler limit reached: at most {max} points per document	Limite del campionatore colore raggiunto: al massimo {max} punti per documento
+	{app} — Screen Color Picker	{app} — Selettore colore dello schermo
+	Click to pick · Esc to cancel	Clic per scegliere · Esc per annullare
+	Scroll to zoom	Scorri per ingrandire
+	Screen capture was not allowed. Allow screen recording for this app in the system settings.	L'acquisizione dello schermo non è stata permessa. Consenti la registrazione dello schermo per questa app nelle impostazioni di sistema.
+	Screen capture is not available here.	L'acquisizione dello schermo qui non è disponibile.
+	The screen capture is not valid.	L'acquisizione dello schermo non è valida.
+	This display is larger than the graphics card can show.	Questo schermo è più grande di quanto la scheda grafica possa mostrare.
+	The screen profile must describe RGB pixels.	Il profilo dello schermo deve descrivere pixel RGB.
+	No screen was captured.	Non è stato acquisito nessuno schermo.
+	Screen capture failed: {reason}	Acquisizione dello schermo non riuscita: {reason}
+	Color Swatch {n}	Campione di colore {n}
+	Swatches imported with changes	Campioni importati con modifiche
+	Swatches exported with changes	Campioni esportati con modifiche
+	Swatches could not be imported: {reason}	Non è stato possibile importare i campioni: {reason}
+	Swatches could not be exported: {reason}	Non è stato possibile esportare i campioni: {reason}
+	The format has no groups; the swatches were written as one list.	Il formato non ha gruppi; i campioni sono stati scritti come un unico elenco.
+	Color book color	Colore del catalogo colori
+	Saturation and brightness	Saturazione e luminosità
+	Color stop {i} of {n}	Punto di colore {i} di {n}
+	{location}, {hex}, opacity {opacity}	{location}, {hex}, opacità {opacity}
+	Opacity stop {i} of {n}	Punto di opacità {i} di {n}
+	{location}, opacity {opacity}	{location}, opacità {opacity}
+	Midpoint {i}	Punto medio {i}
+	Opacity midpoint {i}	Punto medio di opacità {i}
+	Delete stop	Elimina punto
+	Selected stop	Punto selezionato
+	Stop color	Colore del punto
+	Double-click a color stop, or press Enter on it, to edit its color	Fai doppio clic su un punto di colore, o premi Invio su di esso, per modificarne il colore
+	Color requested for stop {number}	Colore richiesto per il punto {number}
+	Color model: {model}	Modello di colore: {model}
+	Field shows	Il campo mostra
+	new	nuovo
+	current	attuale
+	New color	Nuovo colore
+	Restore current color	Ripristina il colore attuale
+	Sample color from the screen	Campiona un colore dallo schermo
+	Choose a Folder	Scegli una cartella
+	Choose	Scegli
+	Folder path	Percorso della cartella
+	Files and folders	File e cartelle
+	File type	Tipo di file
+	Reading the folder…	Lettura della cartella…
+	No items to show.	Nessun elemento da mostrare.
+	This folder can't be read: {error}	Questa cartella non si può leggere: {error}
+	{name} wasn't found.	{name} non è stato trovato.
+	Showing the first {count} items.	Sono mostrati i primi {count} elementi.
+	“{name}” already exists. Replace it?	“{name}” esiste già. Sostituirlo?
+	No file dialog can open: {cause}. Install xdg-desktop-portal with a backend (xdg-desktop-portal-gtk, -kde or -gnome) and libdbus, or zenity. Meanwhile, drop a file onto the window or paste a copied image.	Non si può aprire nessuna finestra dei file: {cause}. Installa xdg-desktop-portal con un backend (xdg-desktop-portal-gtk, -kde o -gnome) e libdbus, oppure zenity. Nel frattempo, trascina un file sulla finestra o incolla un'immagine copiata.
+	The file was not found.	Il file non è stato trovato.
+	Recently Used	Usati di recente
+	Edit text to insert glyphs	Modifica il testo per inserire glifi
+	Loading fonts…	Caricamento dei caratteri…
+	Alternates for Selection	Alternative per la selezione
+	Numbers	Numeri
+	Currency	Valuta
+	Math Symbols	Simboli matematici
+	Latin	Latino
+	Greek	Greco
+	Cyrillic	Cirillico
+	Letterlike Symbols	Simboli letterali
+	Superscripts and Subscripts	Apici e pedici
+	Ornaments	Ornamenti
+	Missing Fonts	Caratteri mancanti
+	Replace With	Sostituisci con
+	Default font	Carattere predefinito
+	Replace Fonts	Sostituisci caratteri
+	Don't Replace	Non sostituire
+	Document Fonts	Caratteri del documento
+	Installed	Installati
+	font '{family}' is not installed; text may render using a fallback face	il carattere '{family}' non è installato; il testo potrebbe essere mostrato con un carattere di riserva
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} non è installato su questo computer, quindi il suo testo è mostrato in {face}. Gli a capo e il numero di pagine possono differire da dove è stato creato il documento.
+	If you have the font file, add it with Add Font… at the end of this list.	Se hai il file del carattere, aggiungilo con Aggiungi carattere… in fondo a questo elenco.
+	Search fonts	Cerca caratteri
+	Recently Used Fonts	Caratteri usati di recente
+	All Fonts	Tutti i caratteri
+	Show favorite fonts	Mostra caratteri preferiti
+	Show similar fonts	Mostra caratteri simili
+	Show variable fonts	Mostra caratteri variabili
+	Filter by class	Filtra per classe
+	All Classes	Tutte le classi
+	Sample	Esempio
+	Font preview: {family}	Anteprima del carattere: {family}
+	No fonts match	Nessun carattere corrisponde
+	Favorite {row}	Preferito {row}
+	Hide Font Classes	Nascondi classi di caratteri
+	Show Font Classes	Mostra classi di caratteri
+	No similar fonts: the current font doesn't say what it looks like.	Nessun carattere simile: il carattere attuale non indica com'è fatto.
+	No favorite fonts yet: click the star beside a font to add it.	Ancora nessun carattere preferito: fai clic sulla stella accanto a un carattere per aggiungerlo.
+	No fonts match these filters.	Nessun carattere corrisponde a questi filtri.
+	Serif	Con grazie
+	Slab Serif	Con grazie squadrate
+	Sans Serif	Senza grazie
+	Monospace	A spaziatura fissa
+	Handwritten	Scritto a mano
+	Blackletter	Gotico
+	Decorative	Decorativo
+	Show styles	Mostra stili
+	Hide styles	Nascondi stili
+	Variable	Variabile
+	Not installed	Non installato
+	Slant	Inclinazione
+	Sans serif	Senza grazie
+	Handwriting	Scrittura a mano
+	Font store	Archivio caratteri
+	The download setting couldn't be saved: {error}	Non è stato possibile salvare l'impostazione dei download: {error}
+	Download from {source}?	Scaricare da {source}?
+	Craft Font Manager downloads {family} ({size}) from {source}, and checks every file before using it.	Craft Font Manager scarica {family} ({size}) da {source}, e controlla ogni file prima di usarlo.
+	Craft Font Manager downloads {family} ({size}) from {host}, the server of {source}, a source you added, and checks every file before using it.	Craft Font Manager scarica {family} ({size}) da {host}, il server di {source}, una fonte che hai aggiunto tu, e controlla ogni file prima di usarlo.
+	Downloads stay allowed until you turn them off.	I download restano permessi finché non li disattivi.
+	Search fonts by name	Cerca caratteri per nome
+	Search installed fonts	Cerca tra i caratteri installati
+	Allow downloads	Permetti i download
+	From each font's source, only when you install or preview a font.	Dalla fonte di ogni carattere, solo quando installi o vedi in anteprima un carattere.
+	All categories	Tutte le categorie
+	Any language	Qualsiasi lingua
+	Name in English or in the language	Nome in inglese o nella lingua
+	Find a language	Trova una lingua
+	Any script	Qualsiasi scrittura
+	All sources	Tutte le fonti
+	All fonts	Tutti i caratteri
+	Clear filters	Cancella filtri
+	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	Ogni app Craft usa i caratteri dell'archivio caratteri. I caratteri di sistema si aggiungono e si tolgono con gli strumenti del sistema.
+	Sentence	Frase
+	Alphabet	Alfabeto
+	Numerals	Numeri
+	Sample text	Testo di esempio
+	Downloads are off	I download sono disattivati
+	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	I caratteri non installati mostrano un esempio quando li vedi in anteprima. Non si scarica niente finché non lo permetti.
+	Families	Famiglie
+	Try another name, or fewer filters.	Prova un altro nome, o meno filtri.
+	Clear search and filters	Cancella ricerca e filtri
+	The font indexes can't be read: {error}	Gli indici dei caratteri non si possono leggere: {error}
+	Looking for installed fonts…	Ricerca dei caratteri installati…
+	No installed fonts match	Nessun carattere installato corrisponde
+	Fonts you install from Browse go here, for every Craft app.	I caratteri che installi da Sfoglia finiscono qui, per ogni app Craft.
+	Try another name.	Prova un altro nome.
+	Installing	Installazione
+	Removing	Rimozione
+	Downloading	Download
+	Couldn't install	Impossibile installare
+	Couldn't remove	Impossibile rimuovere
+	Couldn't download	Impossibile scaricare
+	Install	Installa
+	Install {family}	Installa {family}
+	Preview {family}	Anteprima di {family}
+	Remove {family}	Rimuovi {family}
+	Not curated	Non selezionato
+	This family comes from a source you added. Craft doesn't review it.	Questa famiglia viene da una fonte che hai aggiunto tu. Craft non la controlla.
+	Designed by {designer}	Disegnato da {designer}
+	Installed on this system	Installato su questo sistema
+	Install all	Installa tutti
+	Remove all	Rimuovi tutti
+	Install {style}	Installa {style}
+	Remove {style}	Rimuovi {style}
+	{size} download	Download di {size}
+	Preview downloads this font ({size}) for this session without installing it.	L'anteprima scarica questo carattere ({size}) per questa sessione senza installarlo.
+	This family comes from a source you added ({url}). Craft doesn't review its fonts or their licences.	Questa famiglia viene da una fonte che hai aggiunto tu ({url}). Craft non controlla i suoi caratteri né le loro licenze.
+	System fonts are removed with your system's own font tools.	I caratteri di sistema si tolgono con gli strumenti del sistema.
+	Removed with your system's font tools	Si toglie con gli strumenti dei caratteri del sistema
+	Designer	Disegnatore
+	Licence	Licenza
+	Download size	Dimensione del download
+	No styles	Nessuno stile
+	Languages · {n}	Lingue · {n}
+	{list} and {n} more	{list} e altri {n}
+	Font sources	Fonti dei caratteri
+	Remove {source}	Rimuovi {source}
+	Changed since added	Cambiato da quando è stato aggiunto
+	The index at this address isn't the one first downloaded from it. Check the source before installing from it.	L'indice a questo indirizzo non è quello scaricato la prima volta. Controlla la fonte prima di installare da essa.
+	Add a source	Aggiungi una fonte
+	Index address	Indirizzo dell'indice
+	A source you add isn't reviewed: add only indexes you trust. Every font is still checked against its index before it is used.	Una fonte che aggiungi non viene controllata: aggiungi solo indici di cui ti fidi. Ogni carattere viene comunque verificato con il suo indice prima di essere usato.
+	Downloading the sources…	Download delle fonti…
+	Update sources	Aggiorna fonti
+	Allow downloads to update	Permetti i download per aggiornare
+	Added. It downloads once downloads are allowed.	Aggiunta. Verrà scaricata quando i download saranno permessi.
+	The source couldn't be added: {error}	Non è stato possibile aggiungere la fonte: {error}
+	The source couldn't be removed: {error}	Non è stato possibile rimuovere la fonte: {error}
+	Main menu	Menu principale
+	{app} Help	Guida di {app}
+	Check for Updates…	Verifica aggiornamenti…
+	System Info…	Informazioni di sistema…
+	Scroll left	Scorri a sinistra
+	Scroll right	Scorri a destra
+	Ribbon menu	Menu a nastro
+	Sync with System	Sincronizza con il sistema
+	Next Mode	Modalità successiva
+	Previous row	Riga precedente
+	Next row	Riga successiva
+	{title} settings	Impostazioni di {title}
+	Import keyboard shortcuts?	Importare le scorciatoie da tastiera?
+	{app} found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from {app}'s. Import it?	{app} ha trovato il tuo set di scorciatoie {set} di un altro editor di immagini su questo computer: {n} scorciatoie sono diverse da quelle di {app}. Importarlo?
+	Edit › Keyboard Shortcuts › Reset All to Defaults undoes an import.	Modifica › Scorciatoie da tastiera › Ripristina tutti i predefiniti annulla un'importazione.
+	Don't Import	Non importare
+	Keyboard shortcuts imported	Scorciatoie da tastiera importate
+	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	Il tuo set di scorciatoie {set} è in uso qui: {n} scorciatoie sono diverse da quelle predefinite. Modifica › Scorciatoie da tastiera le mostra; Ripristina tutti i predefiniti lo annulla.
+	The keyboard shortcut set was not imported: {error}	Il set di scorciatoie non è stato importato: {error}
+	Reset All…	Ripristina tutto…
+	Restore every default shortcut in this set?	Ripristinare tutte le scorciatoie predefinite di questo set?
+	Reset All	Ripristina tutto
+	Filter:	Filtro:
+	Search:	Cerca:
+	Search by key	Cerca per tasto
+	All Commands	Tutti i comandi
+	{menu} Menu	Menu {menu}
+	{panel} Panel	Pannello {panel}
+	Fixed Keys	Tasti fissi
+	With Shortcut	Con scorciatoia
+	Changed	Modificati
+	Conflicts	Conflitti
+	(cycles)	(a rotazione)
+	{label} (cycles)	{label} (a rotazione)
+	Shares a shortcut with another command	Condivide una scorciatoia con un altro comando
+	{label} (Changed)	{label} (modificato)
+	Commands	Comandi
+	Detail pane size	Dimensione del riquadro dei dettagli
+	Select a command to see and change its shortcuts	Seleziona un comando per vederne e cambiarne le scorciatoie
+	{chord} (Default)	{chord} (predefinita)
+	Current shortcuts:	Scorciatoie attuali:
+	New shortcut:	Nuova scorciatoia:
+	New shortcut: {chord}	Nuova scorciatoia: {chord}
+	press keys	premi i tasti
+	{chord} (press again for a double press)	{chord} (premi di nuovo per una doppia pressione)
+	Context:	Contesto:
+	Default: {chord}	Predefinita: {chord}
+	Currently assigned to:	Attualmente assegnata a:
+	Not assigned	Non assegnata
+	{label} ({scope}, both work)	{label} ({scope}, funzionano entrambe)
+	Add a shortcut to {label}	Aggiungi una scorciatoia a {label}
+	Remove {chord} from {label}	Rimuovi {chord} da {label}
+	Restore the default for {label}	Ripristina la predefinita per {label}
+	{label}: press keys	{label}: premi i tasti
+	Now used by {label}	Ora usata da {label}
+	Categories:	Categorie:
+	Now used by {command}	Ora usata da {command}
+	Not used by any command	Non usata da nessun comando
+	{label}: {chord} (Now used by {holder})	{label}: {chord} (ora usata da {holder})
+	the shortcut has no key	la scorciatoia non ha un tasto
+	unknown modifier {key}	modificatore {key} sconosciuto
+	modifier {key} given twice	modificatore {key} indicato due volte
+	key sequences are not supported	le sequenze di tasti non sono supportate
+	the scope name is not valid	il nome dell'ambito non è valido
+	Keyboard	Tastiera
+	Keyboard: US	Tastiera: US
+	Keyboard: US (macOS)	Tastiera: US (macOS)
+	Control	Ctrl
+	Option	Opzione
+	Caps Lock	Bloc Maiusc
+	Panel or context	Pannello o contesto
+	Modifier on	Modificatore attivo
+	Click a key to see its shortcuts	Fai clic su un tasto per vederne le scorciatoie
+	Key: {key}	Tasto: {key}
+	Assign to Selected	Assegna al selezionato
+	Assign {chord} to {label}	Assegna {chord} a {label}
+	Select a command first	Seleziona prima un comando
+	Nothing uses this key	Nessun comando usa questo tasto
+	{chord} is used by {label}	{chord} è usata da {label}
+	{chord} was removed from {label}	{chord} è stata tolta da {label}
+	Also used by {label}	Usata anche da {label}
+	{chord} is reserved by the system	{chord} è riservata al sistema
+	A command can have at most {n} shortcuts	Un comando può avere al massimo {n} scorciatoie
+	The scope {scope} is unknown	L'ambito {scope} è sconosciuto
+	Too many shortcuts are assigned	Sono assegnate troppe scorciatoie
+	This command is unknown	Questo comando è sconosciuto
+	Take It	Prendila
+	Accept and Go to Conflict	Accetta e vai al conflitto
+	Keep Both	Mantieni entrambe
+	Go to Conflict	Vai al conflitto
+	Undo Changes	Annulla modifiche
+	{key}: no command has this name	{key}: nessun comando ha questo nome
+	{key}: “{text}” is not a shortcut ({error})	{key}: “{text}” non è una scorciatoia ({error})
+	{key}: {text} is reserved by the system	{key}: {text} è riservata al sistema
+	{key}: the scope in “{text}” is unknown	{key}: l'ambito in “{text}” è sconosciuto
+	{key}: listed more than once	{key}: elencato più di una volta
+	{key}: part of the entry was dropped	{key}: parte della voce è stata scartata
+	(modified)	(modificato)
+	New Set…	Nuovo set…
+	Revert Set	Ripristina set
+	Summarize…	Riassumi…
+	Based on:	Basato su:
+	Current shortcuts	Scorciatoie attuali
+	Save changes to “{set}”?	Salvare le modifiche a “{set}”?
+	Delete the set “{set}”?	Eliminare il set “{set}”?
+	Keyboard Shortcuts (JSON)	Scorciatoie da tastiera (JSON)
+	The name is empty, too long or has control characters	Il nome è vuoto, troppo lungo o contiene caratteri di controllo
+	A set with this name exists	Esiste già un set con questo nome
+	The set was not found	Il set non è stato trovato
+	Built-in sets cannot be changed	I set predefiniti non si possono modificare
+	There are too many sets	Ci sono troppi set
+	This is not a shortcut set file	Questo non è un file di set di scorciatoie
+	This is not a craft-keymap file	Questo non è un file craft-keymap
+	This file is from a newer version (format {n})	Questo file è di una versione più recente (formato {n})
+	The file is too large	Il file è troppo grande
+	Import “{set}”	Importa “{set}”
+	Set name:	Nome del set:
+	Cancel Import	Annulla importazione
+	line {n}	riga {n}
+	Will change	Cambierà
+	Not matched	Non corrisposto
+	Approximated	Approssimato
+	Suggestions ({n})	Suggerimenti ({n})
+	numeric keypad key read as main key	tasto del tastierino numerico letto come tasto principale
+	Matched without change	Corrisposto senza modifiche
+	Command for {item}	Comando per {item}
+	Choose a command…	Scegli un comando…
+	no command has this name	nessun comando ha questo nome
+	more than one command fits	più di un comando corrisponde
+	in a context that is not imported	in un contesto che non viene importato
+	only a command of the other kind fits (tool or menu command)	corrisponde solo un comando dell'altro tipo (strumento o comando di menu)
+	empty shortcut	scorciatoia vuota
+	the shortcut is too long	la scorciatoia è troppo lunga
+	unknown key {key}	tasto {key} sconosciuto
+	unsupported modifier {key}	modificatore {key} non supportato
+	{label} keeps its shortcuts (matched by a panel menu name)	{label} mantiene le sue scorciatoie (corrisposto dal nome di un menu del pannello)
+	Import as New Set	Importa come nuovo set
+	Imported	Importato
+	Imported as “{set}”	Importato come “{set}”
+	Taken from other commands	Prese da altri comandi
+	Not changed	Non modificato
+	taken by {label}	presa da {label}
+	taken by a later entry	presa da una voce successiva
+	reserved by the system	riservata al sistema
+	the scope is unknown	l'ambito è sconosciuto
+	the set's shortcuts could not be added	non è stato possibile aggiungere le scorciatoie del set
+	the shortcuts could not be removed	non è stato possibile togliere le scorciatoie
+	Copy Report	Copia rapporto
+	The file is larger than a keyboard shortcut set can be.	Il file è più grande di quanto possa essere un set di scorciatoie.
+	The file is not a Photoshop keyboard shortcut set: {message}	Il file non è un set di scorciatoie di Photoshop: {message}
+	This saved text is not a shortcut and is not used.	Questo testo salvato non è una scorciatoia e non viene usato.
+	Column {n} width	Larghezza della colonna {n}
+	Column {letter}	Colonna {letter}
+	Header	Intestazione
+	Footer	Piè di pagina
+	First Page Header	Intestazione della prima pagina
+	Even Page Header	Intestazione delle pagine pari
+	Odd Page Header	Intestazione delle pagine dispari
+	Duplicate Artboard	Duplica tavola da disegno
+	Delete Artboard	Elimina tavola da disegno
+	Artboard Options	Opzioni della tavola da disegno
+	Visible	Visibile
+	Lock {row}	Blocca {row}
+	Left Margin	Margine sinistro
+	Right Margin	Margine destro
+	Top Margin	Margine superiore
+	Bottom Margin	Margine inferiore
+	Header Margin	Margine dell'intestazione
+	Footer Margin	Margine del piè di pagina
+	Table Row Border	Bordo della riga di tabella
+	{name} vertical	{name} verticale
+	{name} margins	Margini {name}
+	Preview unavailable	Anteprima non disponibile
+	"{page}" is not a page number or label	"{page}" non è un numero o un'etichetta di pagina
+	page {n} is out of range (1–{count})	la pagina {n} è fuori intervallo (1–{count})
+	Too many pages	Troppe pagine
+	Page range	Intervallo di pagine
+	Current page ({page})	Pagina attuale ({page})
+	of {count}	di {count}
+	Previous Screen	Schermata precedente
+	Next Screen	Schermata successiva
+	Page Setup	Imposta pagina
+	Document Setup	Imposta documento
+	Gutter	Rilegatura
+	Mirror margins	Margini speculari
+	Facing Pages	Pagine affiancate
+	Number of Pages	Numero di pagine
+	More Paper Sizes…	Altri formati carta…
+	Vertical alignment	Allineamento verticale
+	Justified	Giustificato
+	Headers and footers	Intestazioni e piè di pagina
+	Different Odd & Even Pages	Pagine pari e dispari diverse
+	Different First Page	Prima pagina diversa
+	Section direction	Direzione della sezione
+	Left-to-right	Da sinistra a destra
+	Right-to-left	Da destra a sinistra
+	Document Grid	Griglia del documento
+	No grid	Nessuna griglia
+	Lines only	Solo righe
+	Lines and characters	Righe e caratteri
+	Text snaps to characters	Il testo si aggancia ai caratteri
+	Characters per line	Caratteri per riga
+	Lines per page	Righe per pagina
+	The margins don't fit on a page this size; make the margins smaller first.	I margini non stanno in una pagina di questo formato; riduci prima i margini.
+	{name}  {size} all	{name}  {size} tutti
+	Custom Margins…	Margini personalizzati…
+	Envelope #10	Busta n. 10
+	Letter - Half	Lettera - Metà
+	Legal - Half	Legale - Metà
+	US Business Card	Biglietto da visita USA
+	Narrow	Stretti
+	Moderate	Moderati
+	Wide	Larghi
+	Mirrored	Speculari
+	Office 2003 Default	Predefiniti di Office 2003
+	Has animations	Ha animazioni
+	New Slide	Nuova diapositiva
+	Pasteboard	Area di lavoro
+	Scroll bars	Barre di scorrimento
+	Change view	Cambia vista
+	Page text	Testo della pagina
+	Page {page} of {count}	Pagina {page} di {count}
+	Top Border	Bordo superiore
+	Bottom Border	Bordo inferiore
+	Left Border	Bordo sinistro
+	Right Border	Bordo destro
+	Inside Horizontal Border	Bordo orizzontale interno
+	Between	Tra
+	Inside Vertical Border	Bordo verticale interno
+	All Borders	Tutti i bordi
+	No Border	Nessun bordo
+	Outside Borders	Bordi esterni
+	Inside Borders	Bordi interni
+	Row Height	Altezza della riga
+	At Least	Almeno
+	Exactly	Esattamente
+	Column Width	Larghezza della colonna
+	Distribute Rows Evenly	Distribuisci righe uniformemente
+	Equal fixed heights for the selected rows; cell text may become overset.	Altezze fisse uguali per le righe selezionate; il testo delle celle potrebbe eccedere.
+	Cell Text	Testo della cella
+	Unmerge	Dividi celle
+	Insert Row	Inserisci riga
+	Insert Column	Inserisci colonna
+	Delete Row	Elimina riga
+	Delete Column	Elimina colonna
+	Right to Left	Da destra a sinistra
+	Alternating Row Fills	Riempimento alternato delle righe
+	Repeat Header Rows	Ripeti righe di intestazione
+	Header Rows	Righe di intestazione
+	Footer Rows	Righe di piè di pagina
+	Print Settings	Impostazioni di stampa
+	Print preview image	Immagine di anteprima di stampa
+	Printer Setup	Impostazione stampante
+	Image box	Riquadro immagine
+	Print settings	Impostazioni di stampa
+	Select a printer	Seleziona una stampante
+	Two-sided	Fronte-retro
+	One-sided	Solo fronte
+	Long edge	Lato lungo
+	Short edge	Lato corto
+	Print Settings…	Impostazioni di stampa…
+	set in Print Settings…	impostato in Impostazioni di stampa…
+	(default)	(predefinita)
+	Finding printers…	Ricerca delle stampanti…
+	Search printers	Cerca stampanti
+	No printers match.	Nessuna stampante corrisponde.
+	Cursor chat	Chat del cursore
+	Say something	Scrivi qualcosa
+	Comments {n}	Commenti {n}
+	Sort by: {sort}	Ordina per: {sort}
+	Resolve	Risolvi
+	Reopen	Riapri
+	Pick an annotation tool, or type above.	Scegli uno strumento di annotazione, o scrivi qui sopra.
+	Code or invite link	Codice o link di invito
+	Join code or invite link	Codice di accesso o link di invito
+	Joining…	Accesso in corso…
+	Try Again	Riprova
+	Follow {name}	Segui {name}
+	Stop following	Smetti di seguire
+	Spotlight me	Metti in evidenza me
+	Stop spotlight	Togli evidenza
+	Can view	Può visualizzare
+	Following {name} · {key} to stop	Stai seguendo {name} · {key} per smettere
+	Remove {name} from session	Rimuovi {name} dalla sessione
+	People in this file	Persone in questo file
+	Nobody else is here yet	Non c'è ancora nessun altro
+	Not in a live session	Non in una sessione dal vivo
+	Compared with {name}	Confrontato con {name}
+	Not a copy of this presentation: slides are matched by position.	Non è una copia di questa presentazione: le diapositive sono abbinate per posizione.
+	No differences left.	Nessuna differenza rimasta.
+	End Review	Termina revisione
+	That image could not be read.	Non è stato possibile leggere l'immagine.
+	That image is too large: up to 4 MiB and 8192 × 8192 pixels.	L'immagine è troppo grande: al massimo 4 MiB e 8192 × 8192 pixel.
+	Drop an image here	Trascina qui un'immagine
+	Drop a photo of a signature here	Trascina qui la foto di una firma
+	Delete thread	Elimina discussione
+	Copy link	Copia link
+	Mark as unread	Segna come non letto
+	Add reaction	Aggiungi reazione
+	Comment by {author}	Commento di {author}
+	Comment by {author}: {words}	Commento di {author}: {words}
+	{n} comments	{n} commenti
+	Version history	Cronologia delle versioni
+	Current version	Versione attuale
+	Save version	Salva versione
+	No saved versions yet. Save a version to mark a point in your work you can come back to.	Ancora nessuna versione salvata. Salva una versione per segnare un punto del lavoro a cui poter tornare.
+	Restore this version	Ripristina questa versione
+	Delete “{title}”? This can't be undone.	Eliminare “{title}”? Non si può annullare.
+	Branches	Rami
+	Branch name	Nome del ramo
+	No branches. A branch is a copy of the file to try changes in, then review and merge.	Nessun ramo. Un ramo è una copia del file in cui provare modifiche, per poi rivederle e unirle.
+	Merged	Unito
+	Archived	Archiviato
+	More ({branch})	Altro ({branch})
+	Create branch	Crea ramo
+	Review and merge	Rivedi e unisci
+	Archive	Archivia
+	You're viewing {title}	Stai visualizzando {title}
+	Back to current version	Torna alla versione attuale
+	Voting session	Sessione di voto
+	Votes per person	Voti per persona
+	Vote on	Vota su
+	All objects	Tutti gli oggetti
+	Sticky notes	Note adesive
+	Start vote	Avvia votazione
+	{n} votes left	{n} voti rimasti
+	Click objects to vote; click your badge to take a vote back	Fai clic sugli oggetti per votare; fai clic sul tuo distintivo per ritirare un voto
+	End vote	Termina votazione
+	Results	Risultati
+	Annotation tools	Strumenti di annotazione
+	Select Annotations	Seleziona annotazioni
+	Move Annotations	Sposta annotazioni
+	Resize Annotation	Ridimensiona annotazione
+	Reshape Annotation	Rimodella annotazione
+	Add Annotation	Aggiungi annotazione
+	Delete Annotations	Elimina annotazioni
+	Erase Ink	Cancella inchiostro
+	Open Annotation	Apri annotazione
+	New Annotation	Nuova annotazione
+	X (points)	X (punti)
+	Y (points)	Y (punti)
+	Width (points)	Larghezza (punti)
+	Height (points)	Altezza (punti)
+	Match	Corrispondi
+	of the following rules:	delle seguenti regole:
+	all	tutte
+	any	qualsiasi
+	Operator	Operatore
+	and	e
+	And	E
+	Or	O
+	+ Rule	+ Regola
+	+ Group	+ Gruppo
+	Add a rule (⌥-click: a group)	Aggiungi una regola (⌥-clic: un gruppo)
+	Remove this rule	Rimuovi questa regola
+	Remove this group	Rimuovi questo gruppo
+	Is set	È impostato
+	Error checking options	Opzioni di controllo degli errori
+	PivotTable Fields	Campi della tabella pivot
+	Choose fields to add to report:	Scegli i campi da aggiungere al rapporto:
+	Use a field's menu to move it between areas:	Usa il menu di un campo per spostarlo tra le aree:
+	Drag fields here	Trascina qui i campi
+	Values	Valori
+	Move to {area}	Sposta in {area}
+	Remove Field	Rimuovi campo
+	Calculated Field…	Campo calcolato…
+	Report Layout	Layout del rapporto
+	Show in Compact Form	Mostra in forma compatta
+	Show in Outline Form	Mostra in forma struttura
+	Show in Tabular Form	Mostra in forma tabellare
+	Σ Values	Σ Valori
+	, 	,
+	Summarize by Sum	Riepiloga per somma
+	Summarize by Count	Riepiloga per conteggio
+	Summarize by Average	Riepiloga per media
+	Summarize by Max	Riepiloga per massimo
+	Summarize by Min	Riepiloga per minimo
+	Show as No Calculation	Mostra senza calcolo
+	Show as % of Grand Total	Mostra come % del totale complessivo
+	Show as Running Total	Mostra come totale progressivo
+	Show as Rank	Mostra come posizione
+	Sort A to Z	Ordina dalla A alla Z
+	Sort Z to A	Ordina dalla Z alla A
+	Group by Years	Raggruppa per anni
+	Group by Quarters	Raggruppa per trimestri
+	Group by Months	Raggruppa per mesi
+	{column} (Showing All)	{column} (tutto visibile)
+	{column}: Filter applied	{column}: filtro applicato
+	Select Cells	Seleziona celle
+	Resize Column	Ridimensiona colonna
+	Resize Row	Ridimensiona riga
+	Move Cells	Sposta celle
+	Column {name}	Colonna {name}
+	Row {n}	Riga {n}
+	Hide Detail, rows {first}–{last}	Nascondi dettagli, righe {first}–{last}
+	Show Detail, rows {first}–{last}	Mostra dettagli, righe {first}–{last}
+	Hide Detail, columns {first}–{last}	Nascondi dettagli, colonne {first}–{last}
+	Show Detail, columns {first}–{last}	Mostra dettagli, colonne {first}–{last}
+	Clear Filter	Cancella filtro
+	Average: {v}	Media: {v}
+	Count: {v}	Conteggio: {v}
+	Numerical Count: {v}	Conteggio numerico: {v}
+	Minimum: {v}	Minimo: {v}
+	Maximum: {v}	Massimo: {v}
+	Sum: {v}	Somma: {v}
+	Count	Conteggio
+	Numerical Count	Conteggio numerico
+	Sum	Somma
+	Click to copy	Clic per copiare
+	Font family	Famiglia di caratteri
+	Metrics	Metrica
+	Optical	Ottica
+	Leading (set to the font size × auto-leading when Auto)	Interlinea (dimensione del carattere × interlinea automatica quando è Auto)
+	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Crenatura: Metrica, Ottica o un valore in 1/1000 em (Alt+←/→ al cursore)
+	Tracking (1/1000 em)	Spaziatura (1/1000 em)
+	Vertical scale	Scala verticale
+	Baseline shift	Spostamento della linea di base
+	Faux Bold	Grassetto simulato
+	Faux Italic	Corsivo simulato
+	Variable font axes	Assi del carattere variabile
+	Contextual Alternates	Alternative contestuali
+	Swash	Svolazzi
+	Stylistic Alternates	Alternative stilistiche
+	Titling Alternates	Alternative per titoli
+	Number:	Numero:
+	Number must be a whole number from {min} to {max}	Il numero deve essere un intero da {min} a {max}
+	Spacing must be from {min} to {max}	La spaziatura deve essere da {min} a {max}
+	One	Una
+	Two	Due
+	Three	Tre
+	Width and spacing	Larghezza e spaziatura
+	Equal column width	Colonne di uguale larghezza
+	Line between	Linea tra le colonne
+	More Columns…	Altre colonne…
+	This section	Questa sezione
+	Whole document	Tutto il documento
+	This point forward	Da questo punto in poi
+	Selected text	Testo selezionato
+	Show replace	Mostra sostituisci
+	Go To	Vai a
+	Find what:	Trova:
+	Replace with:	Sostituisci con:
+	Match case	Maiuscole/minuscole
+	Whole words	Parole intere
+	Use wildcards	Usa caratteri jolly
+	Search Options	Opzioni di ricerca
+	Match prefix	Corrispondenza prefisso
+	Match suffix	Corrispondenza suffisso
+	Ignore punctuation characters	Ignora la punteggiatura
+	Ignore white-space characters	Ignora gli spazi
+	Regular expressions	Espressioni regolari
+	Replace All	Sostituisci tutto
+	All done. We made {n} replacements.	Fatto. Abbiamo fatto {n} sostituzioni.
+	{app} can't find “{text}”.	{app} non trova “{text}”.
+	Go to what:	Vai a:
+	Highlight All	Evidenzia tutto
+	Clear Highlighting	Cancella evidenziazione
+	Paragraph Mark	Segno di paragrafo
+	Tab Character	Carattere di tabulazione
+	Any Character	Qualsiasi carattere
+	Any Digit	Qualsiasi cifra
+	Any Letter	Qualsiasi lettera
+	Caret Character	Carattere accento circonflesso
+	Nonbreaking Hyphen	Trattino unificatore
+	Optional Hyphen	Trattino facoltativo
+	White Space	Spazio vuoto
+	Section Break	Interruzione di sezione
+	Manual Line Break	Interruzione di riga manuale
+	Find What Text	Testo da trovare
+	Clipboard Contents	Contenuto degli appunti
+	Column Break	Interruzione di colonna
+	Endnote Mark	Segno di nota di chiusura
+	Footnote Mark	Segno di nota a piè di pagina
+	Manual Page Break	Interruzione di pagina manuale
+	Beginning of Word	Inizio della parola
+	End of Word	Fine della parola
+	Any Single Character	Un solo carattere qualsiasi
+	Any Number of Characters	Qualsiasi numero di caratteri
+	Find What Expression	Espressione da trovare
+	The Find what text is longer than {max} characters	Il testo da trovare è più lungo di {max} caratteri
+	An opening brace needs a closing brace	Una parentesi graffa aperta richiede una chiusa
+	An opening bracket needs a closing bracket	Una parentesi quadra aperta richiede una chiusa
+	{count} is not a valid count	{count} non è un conteggio valido
+	Counts go up to {max}	I conteggi arrivano fino a {max}
+	[ ] needs at least one character	[ ] richiede almeno un carattere
+	[{from}-{to}] is not in ascending order	[{from}-{to}] non è in ordine crescente
+	This wildcard pattern can't be searched for	Questo modello con caratteri jolly non si può cercare
+	A ( needs a closing )	Una ( richiede una ) di chiusura
+	A ) has no ( before it	Una ) non ha una ( prima
+	A [ needs a closing ]	Una [ richiede una ] di chiusura
+	Nothing before the repeat (*, +, ? or a count)	Niente prima della ripetizione (*, +, ? o un conteggio)
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Un conteggio di ripetizione è un numero, un numero e una virgola, o due numeri con il primo non maggiore del secondo
+	A range of a [ ] class must go up, as in [a-z]	Un intervallo di una classe [ ] deve salire, come in [a-z]
+	A group name must be a word, used once	Il nome di un gruppo deve essere una parola, usata una volta
+	Back-references and look-around are not supported	I riferimenti all'indietro e le asserzioni di contesto non sono supportati
+	This flag is not supported	Questo flag non è supportato
+	The expression is too big	L'espressione è troppo grande
+	This is not a valid regular expression	Questa non è un'espressione regolare valida
+	Insert Hyperlink	Inserisci collegamento ipertestuale
+	Edit Hyperlink	Modifica collegamento ipertestuale
+	Link to:	Collega a:
+	Existing File or Web Page	File o pagina web esistente
+	Place in This Document	Posizione in questo documento
+	E-mail Address	Indirizzo email
+	Text to display:	Testo da mostrare:
+	Address:	Indirizzo:
+	E-mail address:	Indirizzo email:
+	Subject:	Oggetto:
+	Select a place in this document:	Seleziona una posizione in questo documento:
+	Top of the Document	Inizio del documento
+	ScreenTip:	Descrizione comando:
+	Highlight click	Evidenzia al clic
+	Remove Link	Rimuovi collegamento
+	Notes	Note
+	Click to add notes	Fai clic per aggiungere note
+	Text start	Inizio del testo
+	Text end	Fine del testo
+	Text on path	Testo su tracciato
+	Left Tab	Tabulazione a sinistra
+	Center Tab	Tabulazione centrata
+	Right Tab	Tabulazione a destra
+	Decimal Tab	Tabulazione decimale
+	Bar Tab	Tabulazione a barra
+	First Line Indent	Rientro della prima riga
+	Hanging Indent	Rientro sporgente
+	Left Indent	Rientro sinistro
+	Right Indent	Rientro destro
+	{kind} at {position}	{kind} a {position}
+	Tab Selector: {kind}	Selettore di tabulazione: {kind}
+	Table Column Width	Larghezza della colonna di tabella
+	Check Spelling	Controllo ortografico
+	Not in Dictionary:	Non nel dizionario:
+	Change To:	Cambia in:
+	Suggestions:	Suggerimenti:
+	Check All Layers	Controlla tutti i livelli
+	Spell check complete.	Controllo ortografico completato.
+	No character style	Nessuno stile di carattere
+	Click to apply, {key}-click to clear overrides, double-click for Style Options	Clic per applicare, {key}-clic per cancellare le modifiche, doppio clic per le opzioni dello stile
+	Select text to apply a character style	Seleziona del testo per applicare uno stile di carattere
+	Clear Override	Cancella modifica
+	Redefine style by current selection	Ridefinisci lo stile dalla selezione attuale
+	Style Options…	Opzioni dello stile…
+	Duplicate style	Duplica stile
+	Create new style (from the selected type)	Crea nuovo stile (dal testo selezionato)
+	Delete style	Elimina stile
+	{name}, overridden	{name}, modificato
+	Default tab stops:	Tabulazioni predefinite:
+	Tab stop position:	Posizione della tabulazione:
+	Leader	Carattere di riempimento
+	Tab stops to be cleared:	Tabulazioni da cancellare:
+	Toggle text orientation	Cambia orientamento del testo
+	Set font style	Imposta stile del carattere
+	Set font size	Imposta dimensione del carattere
+	Create warped text	Crea testo deformato
+	Toggle Character and Paragraph panels	Mostra/nascondi pannelli Carattere e Paragrafo
+	Anti-aliasing method	Metodo di anti-aliasing
+	Text orientation	Orientamento del testo
+	Sharp	Netto
+	Crisp	Nitido
+	Windows LCD	LCD di Windows
+	Horizontal type	Testo orizzontale
+	Vertical type	Testo verticale
+	Left align text	Allinea il testo a sinistra
+	Center text	Centra il testo
+	Right align text	Allinea il testo a destra
+	Justify last left	Giustifica, ultima riga a sinistra
+	Justify last centered	Giustifica, ultima riga centrata
+	Justify last right	Giustifica, ultima riga a destra
+	Justify all	Giustifica tutto
+	Justification needs a text box; point text has none	La giustificazione richiede una casella di testo; il testo a punto non ne ha
+	Automatic paragraph direction	Direzione del paragrafo automatica
+	Left-to-right paragraph direction	Direzione del paragrafo da sinistra a destra
+	Right-to-left paragraph direction	Direzione del paragrafo da destra a sinistra
+	Indent left margin	Rientro del margine sinistro
+	Indent right margin	Rientro del margine destro
+	Indent first line	Rientro della prima riga
+	Add space before paragraph	Aggiungi spazio prima del paragrafo
+	Add space after paragraph	Aggiungi spazio dopo il paragrafo
+	Hyphenate	Sillabazione
+	Align text to the top	Allinea il testo in alto
+	Center text vertically	Centra il testo verticalmente
+	Align text to the bottom	Allinea il testo in basso
+	Justify low	Giustifica in basso
+	Distributed	Distribuito
+	Indentation	Rientro
+	Before text	Prima del testo
+	After text	Dopo il testo
+	First line	Prima riga
+	Hanging	Sporgente
+	Spacing before	Spazio prima
+	Spacing after	Spazio dopo
+	Single	Singola
+	1.5 lines	1,5 righe
+	Double	Doppia
+	At	A
+	Tabs…	Tabulazioni…
+	At least	Almeno
+	Sample Text	Testo di esempio
+	{field} must be from {min} to {max}	{field} deve essere da {min} a {max}
+	Indents and Spacing	Rientri e spaziatura
+	Line and Page Breaks	Interruzioni di riga e di pagina
+	Asian Typography	Tipografia asiatica
+	Mirror indents	Rientri speculari
+	Don't add space between paragraphs of the same style	Non aggiungere spazio tra paragrafi dello stesso stile
+	Formatting exceptions	Eccezioni di formattazione
+	Widow/Orphan control	Controllo righe isolate
+	Keep with next	Mantieni con il successivo
+	Keep lines together	Mantieni le righe insieme
+	Page break before	Interruzione di pagina prima
+	Suppress line numbers	Elimina numeri di riga
+	Don't hyphenate	Non sillabare
+	Line breaking	Interruzione di riga
+	Character Spacing	Spaziatura dei caratteri
+	Apply Asian line-breaking rules (kinsoku)	Applica le regole asiatiche di interruzione di riga (kinsoku)
+	Allow Latin text to wrap in the middle of a word	Permetti al testo latino di andare a capo a metà parola
+	Allow hanging punctuation	Permetti la punteggiatura sporgente
+	Compress punctuation at the start of a line	Comprimi la punteggiatura a inizio riga
+	Add space between Asian and Latin text	Aggiungi spazio tra testo asiatico e latino
+	Add space between Asian text and numbers	Aggiungi spazio tra testo asiatico e numeri
+	Style name	Nome dello stile
+	Include {attribute}	Includi {attribute}
+	Appearance Mode	Modalità di aspetto
+	Favorite	Preferito
+	Remove from Favorites	Rimuovi dai preferiti
+	Comfortable	Comoda
+	UI Font Size	Dimensione del carattere dell'interfaccia
+	Tiny	Minuscola
+	Reduced	Ridotta
+	Crop frame	Riquadro di ritaglio
+	Whole frame	Riquadro intero
+	Crop corner, top left	Angolo di ritaglio, in alto a sinistra
+	Crop corner, top right	Angolo di ritaglio, in alto a destra
+	Crop corner, bottom right	Angolo di ritaglio, in basso a destra
+	Crop corner, bottom left	Angolo di ritaglio, in basso a sinistra
+	Crop edge, top	Bordo di ritaglio, in alto
+	Crop edge, right	Bordo di ritaglio, a destra
+	Crop edge, bottom	Bordo di ritaglio, in basso
+	Crop edge, left	Bordo di ritaglio, a sinistra
+	Rotation compass	Bussola di rotazione
+	Horizontal ruler	Righello orizzontale
+	Vertical ruler	Righello verticale
+	Ruler origin	Origine del righello
+	Ruler units	Unità del righello
+	Reset Zero Point	Reimposta punto zero
+	Horizontal scroll bar	Barra di scorrimento orizzontale
+	Vertical scroll bar	Barra di scorrimento verticale
+	Scroll up	Scorri in alto
+	Scroll down	Scorri in basso
+	Zoom direction	Direzione dello zoom
+	Resize Windows to Fit	Ridimensiona le finestre per adattarle
+	Scrubby Zoom	Zoom trascinando
+	Scroll All Windows	Scorri tutte le finestre
+	Reset View	Reimposta vista
+	Fit Screen	Adatta allo schermo
+	Fill Screen	Riempi lo schermo
+	Visible area horizontal position	Posizione orizzontale dell'area visibile
+	Visible area vertical position	Posizione verticale dell'area visibile
+	Document preview	Anteprima del documento
+	View {n}	Vista {n}
+	Resize views	Ridimensiona viste
+	Vertical guide	Guida verticale
+	Horizontal guide	Guida orizzontale
+	Open path	Tracciato aperto
+	Outline edges	Contorni dei bordi
+	Hardness:	Durezza:
+	Density:	Densità:
+	Move bar	Sposta barra
+	Hide bar	Nascondi barra
+	Reset bar position	Reimposta posizione della barra
+	Pin bar position	Fissa posizione della barra
+	Diameter {diameter} px, hardness {level} %	Diametro {diameter} px, durezza {level} %
+	The file is missing	Il file manca
+	The picture could not be read	Non è stato possibile leggere l'immagine
+	The picture could not be made	Non è stato possibile creare l'immagine
+	Still rendering…	Disegno ancora in corso…
+	The thumbnail could not be made	Non è stato possibile creare la miniatura
+	Times	Volte
+	Pixels/Inch	Pixel/pollice
+	Pixels/Centimetre	Pixel/centimetro
+	Minutes	Minuti
+	Lines/Inch	Linee/pollice
+	Lines/Centimetre	Linee/centimetro
+	Reset to default	Ripristina predefinito
+	Reset to default: {value}	Ripristina predefinito: {value}
+	 › 	 ›
+	Delete {name}?	Eliminare {name}?
+	Delete {things}? {names}	Eliminare {things}? {names}
+	Damaged file	File danneggiato
+	“{name}” has damaged data. Open it anyway?	“{name}” contiene dati danneggiati. Aprirlo comunque?
+	Open Anyway	Apri comunque
+	File changed	File modificato
+	“{name}” was changed by another app after it was opened or saved here.	“{name}” è stato modificato da un'altra app dopo essere stato aperto o salvato qui.
+	Replace it with this document, or cancel and use Save As to keep both.	Sostituiscilo con questo documento, oppure annulla e usa Salva con nome per tenerli entrambi.
+	Replace file	Sostituisci file
+	The name in the save dialog was “{answered}”.	Il nome nella finestra di salvataggio era “{answered}”.
+	Delete mask	Elimina maschera
+	Apply the mask to the layer before removing it?	Applicare la maschera al livello prima di toglierla?
+	Delete vector mask	Elimina maschera vettoriale
+	Delete the vector mask?	Eliminare la maschera vettoriale?
+	Confirm	Conferma
+	Do you want to save the changes you made to “{name}” before closing?	Vuoi salvare le modifiche fatte a “{name}” prima di chiudere?
+	Do you want to save the changes you made to “{name}” before quitting?	Vuoi salvare le modifiche fatte a “{name}” prima di uscire?
+	Revert “{name}” to the last saved version? Your changes will be lost.	Tornare all'ultima versione salvata di “{name}”? Le modifiche andranno perse.
+	Apply to All	Applica a tutti
+	Recover Unsaved Work	Recupera lavoro non salvato
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	“{name}” ha modifiche non salvate da una sessione precedente, salvate automaticamente {age}.
+	Updating preview	Aggiornamento dell'anteprima
+	Preview failed: {error}	Anteprima non riuscita: {error}
+	Move tab group	Sposta gruppo di schede
+	Move panel column	Sposta colonna di pannelli
+	Collapse column to icons	Comprimi colonna a icone
+	Expand column	Espandi colonna
+	Show in two columns	Mostra su due colonne
+	Show in one column	Mostra su una colonna
+	Move panel window	Sposta finestra del pannello
+	Close panel window	Chiudi finestra del pannello
+	Panel Menu	Menu del pannello
+	Close {name}	Chiudi {name}
+	Choose a workspace	Scegli uno spazio di lavoro
+	Pane options	Opzioni del riquadro
+	Search Tools	Cerca strumenti
+	All Tools	Tutti gli strumenti
+	Drag tools to or from the toolbar.	Trascina gli strumenti dentro o fuori dalla barra degli strumenti.
+	Restore Defaults	Ripristina predefiniti
+	In toolbar	Nella barra degli strumenti
+	More actions	Altre azioni
+	{title} moved to position {position} of {count}	{title} spostato in posizione {position} di {count}
+	A built-in workspace has this name.	Uno spazio di lavoro predefinito ha questo nome.
+	A saved workspace has this name. OK replaces it.	Uno spazio di lavoro salvato ha questo nome. OK lo sostituisce.
+	Capture	Acquisisci
+	Panel locations are always saved in the workspace.	Le posizioni dei pannelli vengono sempre salvate nello spazio di lavoro.
+	Menus	Menu
+	The current workspace can't be deleted.	Lo spazio di lavoro attuale non si può eliminare.
+	Contributors: {contributors} · Commits: {commits}	Collaboratori: {contributors} · Commit: {commits}
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} righe (Δ {delta}), +{binAdded} / −{binDeleted} risorse binarie, {first} – {last}
+	File Settings	Impostazioni del file
+	Lossless	Senza perdita
+	Constrain Proportions	Mantieni proporzioni
+	Document Profile	Profilo del documento
+	Embed Color Profile	Incorpora profilo colore
+	Bits/Pixel	Bit/pixel
+	ICO is limited to 256 × 256 pixels	ICO è limitato a 256 × 256 pixel
+	Scale must be within 1–1000 percent	La scala deve essere tra 1 e 1000 percento
+	Export size must be within 1–300,000 pixels	La dimensione di esportazione deve essere tra 1 e 300.000 pixel
+	Scale All	Scala tutto
+	Add a size	Aggiungi una dimensione
+	Size {n}	Dimensione {n}
+	Suffix {n}	Suffisso {n}
+	Remove size {n}	Rimuovi dimensione {n}
+	Exporting several sizes at once needs a folder, which this build can't write to; export one size at a time	Esportare più dimensioni insieme richiede una cartella, in cui questa versione non può scrivere; esporta una dimensione alla volta
+	Export Preset	Preimpostazione di esportazione
+	Use:	Usa:
+	Add Open Files	Aggiungi file aperti
+	Sort By Name	Ordina per nome
+	Add the files to load	Aggiungi i file da caricare
+	Choose a folder to load	Scegli una cartella da caricare
+	Edit Selected Guides	Modifica guide selezionate
+	Light Red	Rosso chiaro
+	Medium Blue	Blu medio
+	Color Picker (Guides)	Selettore colore (guide)
+	New Guide Layout	Nuova disposizione delle guide
+	5 Columns, 3 Rows	5 colonne, 3 righe
+	8 Columns	8 colonne
+	12 Columns	12 colonne
+	Selected Artboards	Tavole da disegno selezionate
+	Leave empty for automatic size	Lascia vuoto per la dimensione automatica
+	Margin	Margine
+	Center Columns	Centra colonne
+	Clear Existing Guides	Cancella guide esistenti
+	Invalid guide layout	Disposizione delle guide non valida
+	The columns or rows, their size and gutter must fit inside the margins.	Le colonne o le righe, la loro dimensione e lo spazio tra di esse devono stare dentro i margini.
+	The margins must leave space inside the target.	I margini devono lasciare spazio dentro la destinazione.
+	Turn on Columns, Rows or Margin.	Attiva Colonne, Righe o Margine.
+	The layout would make too many guides.	La disposizione creerebbe troppe guide.
+	Select an artboard or a layer inside one.	Seleziona una tavola da disegno o un livello al suo interno.
+	Navigator Panel Options	Opzioni del pannello Navigatore
+	Color Picker (Proxy Color)	Selettore colore (colore di riferimento)
+	Preset Categories	Categorie di preimpostazioni
+	Blank Document Presets	Preimpostazioni di documento vuoto
+	Saved Presets	Preimpostazioni salvate
+	Art & Illustration	Arte e illustrazione
+	Film & Video	Film e video
+	Untitled-1	Senza titolo-1
+	Width Unit	Unità della larghezza
+	Height Unit	Unità dell'altezza
+	Resolution Unit	Unità della risoluzione
+	Color Profile	Profilo colore
+	Working: {name}	Di lavoro: {name}
+	Custom background color	Colore di sfondo personalizzato
+	Save Document Preset	Salva preimpostazione di documento
+	Save Preset	Salva preimpostazione
+	Preset Name	Nome della preimpostazione
+	Saved {n}	Salvate {n}
+	No saved presets yet.	Ancora nessuna preimpostazione salvata.
+	At most 256 document presets can be saved	Si possono salvare al massimo 256 preimpostazioni di documento
+	Lab Color	Colore Lab
+	32 bit (float)	32 bit (virgola mobile)
+	Pixel Aspect Ratio	Proporzioni dei pixel
+	Square Pixels	Pixel quadrati
+	D1/DV NTSC (0.91)	D1/DV NTSC (0,91)
+	D1/DV PAL (1.09)	D1/DV PAL (1,09)
+	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC panoramico (1,21)
+	HDV 1080/DVCPRO HD 720 (1.33)	HDV 1080/DVCPRO HD 720 (1,33)
+	D1/DV PAL Widescreen (1.46)	D1/DV PAL panoramico (1,46)
+	Anamorphic 2:1 (2)	Anamorfico 2:1 (2)
+	DVCPRO HD 1080 (1.5)	DVCPRO HD 1080 (1,5)
+	Blank Document Presets ({n})	Preimpostazioni di documento vuoto ({n})
+	Preset Details	Dettagli della preimpostazione
+	Default Size	Dimensione predefinita
+	Default {app} Size	Dimensione predefinita di {app}
+	“{name}” is protected. Enter a password to open it.	“{name}” è protetto. Inserisci una password per aprirlo.
+	“{name}” has security restrictions. Enter its permissions password to lift them.	“{name}” ha restrizioni di sicurezza. Inserisci la password dei permessi per toglierle.
+	Set Password	Imposta password
+	Password strength	Robustezza della password
+	Strength: {strength}	Robustezza: {strength}
+	That password is not correct.	La password non è corretta.
+	Leave both fields empty to remove the password.	Lascia vuoti entrambi i campi per togliere la password.
+	Rendering preview	Disegno dell'anteprima
+	Sheet {p} of {n}	Foglio {p} di {n}
+	Preview: sheet {p} of {n}	Anteprima: foglio {p} di {n}
+	No pages	Nessuna pagina
+	Save for Web (Legacy)	Salva per il web (precedente)
+	[Unnamed]	[Senza nome]
+	2-Up	2 viste
+	4-Up	4 viste
+	Restrictive (Web)	Restrittivo (web)
+	Web Snap	Aggancio web
+	Matte color	Colore opaco
+	Copyright and Contact Info	Copyright e contatti
+	Constrain proportions	Mantieni proporzioni
+	Drag to pan · {modifier}+scroll to zoom · Double-click to fit	Trascina per spostare · {modifier}+rotellina per ingrandire · Doppio clic per adattare
+	{seconds} sec @ 56.6 Kbps	{seconds} s a 56,6 Kbps
+	  ·  {count} colors	  ·  {count} colori
+	  ·  Proxy preview	  ·  Anteprima ridotta
+	Encoding	Codifica
+	All User Slices	Tutte le sezioni utente
+	Selected Slices	Sezioni selezionate
+	Save HTML and Images	Salva HTML e immagini
+	Canvas Size	Dimensione quadro
+	{size} (was {old})	{size} (era {old})
+	Current Size	Dimensione attuale
+	New Size	Nuova dimensione
+	Width unit	Unità della larghezza
+	Height unit	Unità dell'altezza
+	Resample	Ricampiona
+	Resample method	Metodo di ricampionamento
+	Scale Styles	Ridimensiona stili
+	Anchor	Ancoraggio
+	Canvas extension color	Colore dell'estensione del quadro
+	Turn on Resample to change the number of pixels.	Attiva Ricampiona per cambiare il numero di pixel.
+	Each side must be 1 to {max} pixels.	Ogni lato deve essere da 1 a {max} pixel.
+	Preserve Details	Mantieni i dettagli
+	Bicubic Smoother (enlargement)	Bicubica più morbida (ingrandimento)
+	Bicubic Sharper (reduction)	Bicubica più nitida (riduzione)
+	Bicubic (smooth gradients)	Bicubica (sfumature morbide)
+	Nearest Neighbor (hard edges)	Vicino più prossimo (bordi netti)
+	Lanczos (sharp)	Lanczos (nitido)
+	Watermark text	Testo della filigrana
+	Inset X	Rientro X
+	Inset Y	Rientro Y
+	{name} in degrees	{name} in gradi
+	JPEG Options	Opzioni JPEG
+	TIFF Options	Opzioni TIFF
+	Targa Options	Opzioni Targa
+	DDS Options	Opzioni DDS
+	Image Options	Opzioni immagine
+	Format Options	Opzioni formato
+	Baseline ("Standard")	Linea di base ("standard")
+	Baseline Optimized	Linea di base ottimizzata
+	Discard Layers and Save a Copy	Scarta i livelli e salva una copia
+	Including layers will increase file size.	Includere i livelli aumenta la dimensione del file.
+	Save Image Pyramid	Salva piramide di immagini
+	Save Transparency	Salva trasparenza
+	Generate Mipmaps	Genera mipmap
+	Template	Modello
+	Choose File…	Scegli file…
+	Alt-click to edit the template	Alt-clic per modificare il modello
+	Sections	Sezioni
+	{name} (modified)	{name} (modificato)
+	Differences from the preset	Differenze dalla preimpostazione
+	Save PDF	Salva PDF
+	New PDF Preset	Nuova preimpostazione PDF
+	Marks and Bleeds	Segni e abbondanze
+	Preserve editing capabilities	Mantieni le funzioni di modifica
+	Embed page thumbnails	Incorpora miniature delle pagine
+	Optimize for fast web view	Ottimizza per la visualizzazione web veloce
+	View PDF after saving	Mostra il PDF dopo il salvataggio
+	Create PDF layers from layers and sublayers	Crea livelli PDF da livelli e sottolivelli
+	Include non-printing layers	Includi livelli non stampabili
+	Color images	Immagini a colori
+	Grayscale images	Immagini in scala di grigi
+	Monochrome images	Immagini monocromatiche
+	Downsampling	Ricampionamento
+	above	sopra
+	Compress text and line art	Comprimi testo e grafica al tratto
+	All printer's marks	Tutti i segni di stampa
+	Color bars	Barre di colore
+	Printer mark type	Tipo di segni di stampa
+	Trim mark weight	Spessore dei segni di taglio
+	Bleeds	Abbondanze
+	Use document bleed settings	Usa le impostazioni di abbondanza del documento
+	Color conversion	Conversione del colore
+	Document profile	Profilo del documento
+	Profile inclusion	Inclusione del profilo
+	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	I file PDF/X-1a sono CMYK: ogni colore viene convertito nella destinazione (vuoto: il profilo CMYK dell'intento di output), senza tag.
+	Files of this standard tag their colours with ICC profiles.	I file di questo standard associano ai colori profili ICC.
+	Output Intent	Intento di output
+	Output intent profile	Profilo dell'intento di output
+	CMYK profile in effect	Profilo CMYK in uso
+	Output condition	Condizione di output
+	Condition identifier	Identificatore della condizione
+	Registry name	Nome del registro
+	Mark as trapped	Segna come con abbondanza
+	PDF/A files carry their own output intent.	I file PDF/A portano il proprio intento di output.
+	Subset fonts below	Incorpora sottoinsiemi dei caratteri sotto il
+	of characters used	dei caratteri usati
+	Convert text to outlines	Converti il testo in tracciati
+	Overprint and Transparency Flattener	Sovrastampa e appiattimento della trasparenza
+	Flattener preset	Preimpostazione di appiattimento
+	PDF 1.3 files have no transparency: the preset flattens it.	I file PDF 1.3 non hanno trasparenza: la preimpostazione la appiattisce.
+	Medium Resolution	Risoluzione media
+	Low Resolution	Risoluzione bassa
+	Document open password	Password di apertura del documento
+	Require a password to open the document	Richiedi una password per aprire il documento
+	Open password	Password di apertura
+	Permissions	Permessi
+	Restrict printing, editing and other tasks	Limita stampa, modifica e altre attività
+	Enable copying of text, images and other content	Permetti la copia di testo, immagini e altri contenuti
+	Enable text access for screen readers	Permetti l'accesso al testo per i lettori di schermo
+	Enable plaintext metadata	Permetti metadati in chiaro
+	Files of a PDF standard can't be password-protected.	I file di uno standard PDF non si possono proteggere con password.
+	Encryption: {name} (set by Compatibility)	Cifratura: {name} (impostata da Compatibilità)
+	None.	Nessuno.
+	{app} Default	Predefinito di {app}
+	High Quality Print	Stampa di alta qualità
+	Press Quality	Qualità tipografica
+	Smallest File Size	Dimensione minima del file
+	No downsampling	Nessun ricampionamento
+	Subsample	Sottocampionamento
+	No conversion	Nessuna conversione
+	Convert to destination	Converti nella destinazione
+	Convert to destination (preserve numbers)	Converti nella destinazione (mantieni i valori)
+	Don't include profiles	Non includere profili
+	Include all profiles	Includi tutti i profili
+	Include destination profile	Includi il profilo di destinazione
+	Include tagged source profiles	Includi i profili di origine con tag
+	Low resolution (150 ppi)	Bassa risoluzione (150 ppi)
+	Inserting, deleting and rotating pages	Inserimento, eliminazione e rotazione delle pagine
+	Filling in form fields and signing	Compilazione dei campi modulo e firma
+	Commenting, filling in form fields and signing	Commenti, compilazione dei campi modulo e firma
+	{standard} files can't be {version}	I file {standard} non possono essere {version}
+	{standard} files can't carry editing data: turn off Preserve editing capabilities	I file {standard} non possono contenere dati di modifica: disattiva Mantieni le funzioni di modifica
+	{standard} files can't have PDF layers: turn off Create PDF layers	I file {standard} non possono avere livelli PDF: disattiva Crea livelli PDF
+	{standard} files can't be password-protected: remove the passwords or choose no standard	I file {standard} non si possono proteggere con password: togli le password o non scegliere uno standard
+	The open and permissions passwords must differ	La password di apertura e quella dei permessi devono essere diverse
+	{version} can't limit printing to low resolution: choose PDF 1.4 or later, or allow high-resolution printing	{version} non può limitare la stampa alla bassa risoluzione: scegli PDF 1.4 o successivo, o permetti la stampa ad alta risoluzione
+	{field} must be {range} (got {value})	{field} deve essere {range} (ricevuto {value})
+	Destination: no RGB or CMYK profile is called “{name}”	Destinazione: nessun profilo RGB o CMYK si chiama “{name}”
+	Destination: {standard} files are CMYK, and “{name}” is an RGB profile	Destinazione: i file {standard} sono CMYK, e “{name}” è un profilo RGB
+	Output intent profile: {standard} files print in CMYK, and “{name}” is an RGB profile	Profilo dell'intento di output: i file {standard} stampano in CMYK, e “{name}” è un profilo RGB
+	Output intent profile: “{name}” is a grey profile, which can't be a {standard} output intent	Profilo dell'intento di output: “{name}” è un profilo in grigio, che non può essere un intento di output {standard}
+	Output intent profile: no profile is called “{name}”, and a {standard} output intent embeds its profile	Profilo dell'intento di output: nessun profilo si chiama “{name}”, e un intento di output {standard} incorpora il suo profilo
+	Output intent profile: no profile is called “{name}”: a {standard} output intent embeds a profile, or names a registered printing condition (condition identifier and registry)	Profilo dell'intento di output: nessun profilo si chiama “{name}”: un intento di output {standard} incorpora un profilo, o indica una condizione di stampa registrata (identificatore della condizione e registro)
+	{version} passwords can have up to {limit} ASCII characters (PDF 1.7 and later take any)	Le password {version} possono avere fino a {limit} caratteri ASCII (PDF 1.7 e successivi accettano qualsiasi carattere)
+	Passwords can have up to {limit} bytes	Le password possono avere fino a {limit} byte
+	Range `{range}`: `{part}` is not a number from 1 to {count}	Intervallo `{range}`: `{part}` non è un numero da 1 a {count}
+	Range `{range}`: `{part}` names no number	Intervallo `{range}`: `{part}` non indica un numero
+	Range `{range}`: `{part}` runs backwards	Intervallo `{range}`: `{part}` va all'indietro
+	Range `{range}` is empty	L'intervallo `{range}` è vuoto
+	Every option matches {preset}.	Ogni opzione corrisponde a {preset}.
+	PDF layers need PDF 1.5 or later: every layer is plain page content	I livelli PDF richiedono PDF 1.5 o successivo: ogni livello diventa normale contenuto della pagina
+	Fonts are embedded as subsets of the characters used: a subset threshold below 100% is not applied	I caratteri sono incorporati come sottoinsiemi dei caratteri usati: una soglia sotto il 100% non viene applicata
+	Permissions need a password: without one they are not applied	I permessi richiedono una password: senza, non vengono applicati
+	{version} encryption covers the metadata too: plaintext metadata needs PDF 1.5 or later	La cifratura {version} copre anche i metadati: i metadati in chiaro richiedono PDF 1.5 o successivo
+	{version} encrypts with a 40-bit key, which can be searched in minutes: choose PDF 1.6 or later for stronger protection	{version} cifra con una chiave a 40 bit, che si può trovare in pochi minuti: scegli PDF 1.6 o successivo per una protezione più forte
+	PDF/A files carry their own output intent: the output intent and Trapped entries are left out	I file PDF/A portano il proprio intento di output: le voci dell'intento di output e Trapped vengono escluse
+	No profile is called “{name}”: the output intent names it without embedding it	Nessun profilo si chiama “{name}”: l'intento di output lo indica senza incorporarlo
+	An output intent needs a profile or a condition identifier: the output condition and registry are left out	Un intento di output richiede un profilo o un identificatore della condizione: la condizione di output e il registro vengono esclusi
+	No properties	Nessuna proprietà
+	No history	Nessuna cronologia
+	Delete Current State	Elimina stato attuale
+	Create New Snapshot	Crea nuova istantanea
+	Create New Document from Current State	Crea nuovo documento dallo stato attuale
+	History Brush Source	Origine del pennello storia
+	Set {row} as History Brush Source	Imposta {row} come origine del pennello storia
+	Search commands	Cerca comandi
+	Search commands, tools and panels…	Cerca comandi, strumenti e pannelli…
+	↑↓ navigate  Enter run  Esc close	↑↓ sposta  Invio esegue  Esc chiude
+	Skip Tour	Salta il tour
+	{n} of {total}	{n} di {total}
+	Search settings	Cerca nelle impostazioni
+	{n} match	{n} risultato
+	{n} matches	{n} risultati
+	No matching settings	Nessuna impostazione corrisponde
+	These settings aren't available yet.	Queste impostazioni non sono ancora disponibili.
+	Reset Section	Reimposta sezione
+	These settings can't be applied yet.	Queste impostazioni non si possono ancora applicare.
+	Applies at next launch.	Si applica al prossimo avvio.
+	These settings can't be applied: {error}	Queste impostazioni non si possono applicare: {error}
+	Grid View	Vista a griglia
+	Preset actions	Azioni della preimpostazione
+	Preset menu	Menu delle preimpostazioni
+	Move to	Sposta in
+	No presets	Nessuna preimpostazione
+	No presets match	Nessuna preimpostazione corrisponde
+	Loaded {file}	Caricato {file}
+	Saved {file}	Salvato {file}
+	Could not read {file}: {reason}	Impossibile leggere {file}: {reason}
+	Could not save {file}: {reason}	Impossibile salvare {file}: {reason}
+	the file was not found	il file non è stato trovato
+	access was denied	l'accesso è stato negato
+	this is not available here	non è disponibile qui
+	the file system reported an error	il file system ha segnalato un errore
+	{name} (built-in)	{name} (predefinita)
+	A preset with this name already exists.	Esiste già una preimpostazione con questo nome.
+	This name can't be used.	Questo nome non si può usare.
+	Manage presets	Gestisci preimpostazioni
+	Save as New Preset…	Salva come nuova preimpostazione…
+	Preset Type	Tipo di preimpostazione
+	No presets of this type.	Nessuna preimpostazione di questo tipo.
+	Document Tabs	Schede dei documenti
+	Files you open show here.	I file che apri compaiono qui.
+	Last Opened	Ultima apertura
+	Created	Data di creazione
+	Pinned Folders	Cartelle fissate
+	Pin the folders you open often.	Fissa qui le cartelle che apri spesso.
+	Looking for files…	Ricerca dei file…
+	Folder unavailable	Cartella non disponibile
+	No files	Nessun file
+	Show more	Mostra altro
+	The newest {shown} of {total}	I {shown} più recenti di {total}
+	Unpin {name}	Togli {name}
+	Pin Folder…	Fissa cartella…
+	Recent file	File recente
+	Pinned folder	Cartella fissata
+	Title Bar	Barra del titolo
+	Align and distribute	Allinea e distribuisci
+	Show the whole path	Mostra il percorso completo
+	Fixed Ratio	Proporzioni fisse
+	Document Sizes	Dimensioni del documento
+	Document Dimensions	Misure del documento
+	Measurement Scale	Scala di misura
+	Scratch Sizes	Dimensioni della memoria di lavoro
+	Efficiency	Efficienza
+	Timing	Tempi
+	Current Tool	Strumento attuale
+	Layer Count	Numero di livelli
+	Scratch: {used}/{available}	Memoria di lavoro: {used}/{available}
+	Efficiency: {value}	Efficienza: {value}
+	Timing: {value}	Tempi: {value}
+	Unrated	Senza valutazione
+	Empty	Vuoto
+	Page Up	Pag su
+	Page Down	Pag giù
+	Escape	Esc
+	Space	Spazio
+	No errors	Nessun errore
+	No events.	Nessun evento.
+	Undo History	Cronologia annullamenti
+	No findings	Nessun risultato
+	Clipped to the layer below	Ritagliato sul livello sottostante
+	Seafoam	Verde mare
+	Indigo	Indaco
+	Fuchsia	Fucsia
+	Expand {row}	Espandi {row}
+	Collapse {row}	Comprimi {row}
+	Expand (Alt-click: all groups)	Espandi (Alt-clic: tutti i gruppi)
+	Collapse (Alt-click: all groups)	Comprimi (Alt-clic: tutti i gruppi)
+	More ({row})	Altro ({row})
+	Menu bar	Barra dei menu
+	Search menus	Cerca nei menu
+	Move Panel To	Sposta pannello in
+	Auto-Collapse Iconic Panels	Comprimi automaticamente i pannelli a icona
+	Collapse to Icons	Comprimi a icone
+	Expand Panels	Espandi pannelli
+	…and {n} more	…e altri {n}
+	The app	L'app
+	Preferences saved	Preferenze salvate
+	Preferences can't be saved	Le preferenze non si possono salvare
+	Some preferences were reset	Alcune preferenze sono state reimpostate
+	Couldn't save preferences: {error}. Retrying…	Impossibile salvare le preferenze: {error}. Nuovo tentativo…
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} continua a riprovare; finché un salvataggio non riesce, le modifiche alle preferenze vanno perse alla chiusura.
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	Il file delle preferenze conteneva valori che {app} non sa leggere per {paths}. Quelle impostazioni sono tornate ai valori predefiniti; il resto delle preferenze è stato caricato.
+	Preferences were reset; the unreadable file was kept as {path}.	Le preferenze sono state reimpostate; il file illeggibile è stato conservato come {path}.
+	Preferences won't be saved: {reason}	Le preferenze non verranno salvate: {reason}
+	Pick a date	Scegli una data
+	Year	Anno
+	Month	Mese
+	Day	Giorno
+	Pick by	Scegli per
+	Search icons	Cerca icone
+	No icons match your search.	Nessuna icona corrisponde alla ricerca.
+	Reset Columns	Reimposta colonne
+	Filter fields	Filtra campi
+	No metadata found	Nessun metadato trovato
+	No fields match	Nessun campo corrisponde
+	Show {row}	Mostra {row}
+	Close {tab}	Chiudi {tab}
+	{tab}, modified	{tab}, modificato
+	More tabs	Altre schede
+	Alt text	Testo alternativo
+	Mark as decorative	Segna come decorativo
+	Several descriptions	Diverse descrizioni
+	Remove “{name}”	Rimuovi “{name}”
+	{name}, some of the selection	{name}, parte della selezione
+	More chips	Altri elementi
+	Make all settings the same	Rendi uguali tutte le impostazioni
+	Slider	Cursore
+	An integer between {low} and {high} is required. Closest value inserted.	Serve un intero tra {low} e {high}. È stato inserito il valore più vicino.
+	A value between {low} and {high} is required. Closest value inserted.	Serve un valore tra {low} e {high}. È stato inserito il valore più vicino.
+	A number between {low} and {high} is required. Closest value inserted.	Serve un numero tra {low} e {high}. È stato inserito il valore più vicino.
+	{label} label	Etichetta {label}
+	Preview failed	Anteprima non riuscita
+	Select {name}	Seleziona {name}
+	Rating of {name}	Valutazione di {name}
+	Smaller Thumbnails	Miniature più piccole
+	Larger Thumbnails	Miniature più grandi
+	{name} low	{name} basso
+	{name} high	{name} alto
+	{from} to {to}	da {from} a {to}
